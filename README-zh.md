@@ -113,6 +113,7 @@ Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架
 - [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni/tree/main/examples/sglive) - SGLive，SGLang-Omni 推理框架里的示例：自建的 Qwen3-ASR 转写、27B 模型分流，执行可换任意视觉模型；用户一开口就暂停执行；带详细实测和推理服务侧的缺口清单。
 - [trycua/cua](https://github.com/trycua/cua) - computer-use 驱动、跨系统沙箱和基准，好几个 agent 用它的 `cua-driver`。
 - [microsoft/OmniParser](https://github.com/microsoft/OmniParser) - 把截图解析成结构化元素，给纯视觉 agent 用。
+- [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge) - 协议桥接工具与 Rust 服务端套件（`sky-bridge-protocol`、`sky-bridge-server-kit`），把官方 macOS `Skydive.app` 经 WebRTC、DataChannel、H.264 `stime` SEI 和 Opus 路由到任意自定义 agent server，支持一键切回官方并内置轨迹回放查看器。
 
 ### 📊 <a name="benchmarks-and-evaluations"></a>基准与评测
 

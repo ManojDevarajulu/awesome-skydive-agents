@@ -113,6 +113,7 @@ Parts that Skydive agents are assembled from but that are not complete agents th
 - [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni/tree/main/examples/sglive) - SGLive, an example in the SGLang-Omni serving runtime. It uses self-hosted Qwen3-ASR for transcription and a 27B model for routing, and the executor can be any vision model. Execution pauses as soon as the user speaks. It includes detailed measurements and a list of gaps on the serving side.
 - [trycua/cua](https://github.com/trycua/cua) - Computer-use drivers, cross-OS sandboxes and benchmarks. Several agents use its `cua-driver`.
 - [microsoft/OmniParser](https://github.com/microsoft/OmniParser) - Screen parser that turns screenshots into structured elements for vision-only agents.
+- [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge) - Protocol bridge and Rust server kit (`sky-bridge-protocol`, `sky-bridge-server-kit`) that routes the official macOS `Skydive.app` to any custom agent server over WebRTC, DataChannel, H.264 `stime` SEI and Opus, with one-click switching back to official and a built-in trajectory inspector.
 
 ### 📊 <a name="benchmarks-and-evaluations"></a>Benchmarks and Evaluations
 
