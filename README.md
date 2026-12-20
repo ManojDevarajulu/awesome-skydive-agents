@@ -119,6 +119,7 @@ Parts that Skydive agents are assembled from but that are not complete agents th
 - [trycua/cua](https://github.com/trycua/cua) - Computer-use drivers, cross-OS sandboxes and benchmarks. Several agents use its `cua-driver`.
 - [microsoft/OmniParser](https://github.com/microsoft/OmniParser) - Screen parser that turns screenshots into structured elements for vision-only agents.
 - [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge) - Protocol bridge and Rust server kit (`sky-bridge-protocol`, `sky-bridge-server-kit`) that routes the official macOS `Skydive.app` to any custom agent server over WebRTC, DataChannel, H.264 `stime` SEI and Opus, with one-click switching back to official and a built-in trajectory inspector.
+- [HUST-AI-HYZ/memory-for-skydive](https://github.com/HUST-AI-HYZ/memory-for-skydive) - Long-term memory add-on built on [MIRIX](https://github.com/Mirix-AI/MIRIX), with integrations for Freefall, opensky, Open Skydive and DeskDive and a watch-along mode beside the official app. Its README reports two-day recall tests on the four agents: 79 of 80 runs passed with MIRIX and 6 of 80 without.
 
 ### 📊 <a name="benchmarks-and-evaluations"></a>Benchmarks and Evaluations
 

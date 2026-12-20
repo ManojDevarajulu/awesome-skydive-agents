@@ -119,6 +119,7 @@ Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架
 - [trycua/cua](https://github.com/trycua/cua) - computer-use 驱动、跨系统沙箱和基准，好几个 agent 用它的 `cua-driver`。
 - [microsoft/OmniParser](https://github.com/microsoft/OmniParser) - 把截图解析成结构化元素，给纯视觉 agent 用。
 - [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge) - 协议桥接工具与 Rust 服务端套件（`sky-bridge-protocol`、`sky-bridge-server-kit`），把官方 macOS `Skydive.app` 经 WebRTC、DataChannel、H.264 `stime` SEI 和 Opus 路由到任意自定义 agent server，支持一键切回官方并内置轨迹回放查看器。
+- [HUST-AI-HYZ/memory-for-skydive](https://github.com/HUST-AI-HYZ/memory-for-skydive) - 基于 [MIRIX](https://github.com/Mirix-AI/MIRIX) 的长期记忆插件，已接入 Freefall、opensky、Open Skydive 和 DeskDive，另有可在官方应用旁运行的旁观模式。README 中报告了四个 agent 的两天回忆测试：加 MIRIX 80 次通过 79 次，不加通过 6 次。
 
 ### 📊 <a name="benchmarks-and-evaluations"></a>基准与评测
 
