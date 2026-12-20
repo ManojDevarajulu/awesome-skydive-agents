@@ -5,7 +5,7 @@
 [![Kordi](https://img.shields.io/badge/Kordi-Realtime_Agent-6d28d9)](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
 
 <p>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90_Skydive_agent-32-0f172a?style=flat-square" width="180" alt="32 开源 Skydive agent"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90_Skydive_agent-36-0f172a?style=flat-square" width="180" alt="36 开源 Skydive agent"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" width="123" alt="3 实时模型接口"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-1-0f172a?style=flat-square" width="65" alt="1 基准"></a>
   <br>
@@ -66,7 +66,7 @@
 
 ### 🖥️ <a name="desktop-agents"></a>桌面 agent
 
-自己实现、不需要 Skydive 账号，能看屏幕、听语音、操作桌面的 agent，按 2026-12-18 的 GitHub 星数排序。平台：🍎 macOS、🪟 Windows、🐧 Linux。
+自己实现、不需要 Skydive 账号，能看屏幕、听语音、操作桌面或手机的 agent，按 2026-12-18 的 GitHub 星数排序。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android。
 
 | 项目 | 语言 | 平台 | 模型 | 最新 |
 | --- | --- | --- | --- | --- |
@@ -78,8 +78,10 @@
 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | Go | 🍎 🪟 🐧 | 只接实时模型：Qwen-Omni-Realtime, Gemini Live | ![stars](https://img.shields.io/github/stars/icodehq/icode-dive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/icodehq/icode-dive?style=flat-square&label=updated) |
 | [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | Python | 🍎 🪟 🐧 | 仅本地（Ollama） | ![stars](https://img.shields.io/github/stars/EschatiaLabs/localdive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/EschatiaLabs/localdive?style=flat-square&label=updated) |
 | [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) | JavaScript | 🍎 🪟 🐧 | DeepSeek Vision; OpenAI; 自定义接口 | ![stars](https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Valen-Team/open-skydive?style=flat-square&label=updated) |
+| [AryaBandhu/jiwa](https://github.com/AryaBandhu/jiwa) | JavaScript | 🍎 🪟 | Gemini；本地命令无需密钥 | ![stars](https://img.shields.io/github/stars/AryaBandhu/jiwa?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/AryaBandhu/jiwa?style=flat-square&label=updated) |
 | [castor639/airglide](https://github.com/castor639/airglide) | Swift, C# | 🍎 🪟 | OpenAI-compatible, Anthropic, Gemini, 本地文本模型 | ![stars](https://img.shields.io/github/stars/castor639/airglide?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/castor639/airglide?style=flat-square&label=updated) |
 | [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | Python | 🍎 | 任意 OpenAI 兼容接口 | ![stars](https://img.shields.io/github/stars/MiG-NJU/MiniSkydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/MiG-NJU/MiniSkydive?style=flat-square&label=updated) |
+| [LarryWg/freedive](https://github.com/LarryWg/freedive) | Kotlin | 📱 | 任意 API 密钥；设备端 Gemini Nano | ![stars](https://img.shields.io/github/stars/LarryWg/freedive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/LarryWg/freedive?style=flat-square&label=updated) |
 | [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | Python | 🍎 | 任意 OpenAI Responses 接口，加 0.8B 执行模型 Dexter | ![stars](https://img.shields.io/github/stars/Steelman-Labs/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Steelman-Labs/open-skydive?style=flat-square&label=updated) |
 | [zicojiao/opendive](https://github.com/zicojiao/opendive) | Swift | 🍎 | 仅 Gemini Live | ![stars](https://img.shields.io/github/stars/zicojiao/opendive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/zicojiao/opendive?style=flat-square&label=updated) |
 | [nafisfaysal/OpenSkydive](https://github.com/nafisfaysal/OpenSkydive) | Swift | 🍎 | Apple Intelligence, Qwen, Ollama; OpenAI, Claude, Gemini | ![stars](https://img.shields.io/github/stars/nafisfaysal/OpenSkydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/nafisfaysal/OpenSkydive?style=flat-square&label=updated) |
@@ -89,12 +91,14 @@
 | [ThinkFlowLab/openSkydive](https://github.com/ThinkFlowLab/openSkydive) | Python | 🍎 🪟 🐧 | 任意 | ![stars](https://img.shields.io/github/stars/ThinkFlowLab/openSkydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/ThinkFlowLab/openSkydive?style=flat-square&label=updated) |
 | [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive) | TypeScript | 🍎 🪟 🐧 | Gemini Live, OpenAI Realtime, OpenRouter, 本地 Whisper | ![stars](https://img.shields.io/github/stars/BOT-HARI-01/opendive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/BOT-HARI-01/opendive?style=flat-square&label=updated) |
 | [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | JavaScript | 🍎 🪟 | 任意 MCP 客户端 | ![stars](https://img.shields.io/github/stars/Mars-CRM-Agent/OpenSkydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Mars-CRM-Agent/OpenSkydive?style=flat-square&label=updated) |
+| [AlexanderDetkov/droid](https://github.com/AlexanderDetkov/droid) | Kotlin | 📱 | 免费模型、ChatGPT、Claude | ![stars](https://img.shields.io/github/stars/AlexanderDetkov/droid?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/AlexanderDetkov/droid?style=flat-square&label=updated) |
 | [Abhishek764/opensky](https://github.com/Abhishek764/opensky) | Python | 🍎 🪟 🐧 | 自选 | ![stars](https://img.shields.io/github/stars/Abhishek764/opensky?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Abhishek764/opensky?style=flat-square&label=updated) |
 | [elreco/opendive](https://github.com/elreco/opendive) | JavaScript | 🍎 🪟 🐧 | ChatGPT, Gemini Live, 离线 Ollama + Whisper | ![stars](https://img.shields.io/github/stars/elreco/opendive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/elreco/opendive?style=flat-square&label=updated) |
 | [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) | JavaScript, Rust | 🪟 | DeepSeek | ![stars](https://img.shields.io/github/stars/weishuyue/SkydiveKit?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/weishuyue/SkydiveKit?style=flat-square&label=updated) |
 | [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive) | Swift | 🍎 | OpenRouter | ![stars](https://img.shields.io/github/stars/UllrAI/OpenSkydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/UllrAI/OpenSkydive?style=flat-square&label=updated) |
 | [sahilmahendrakar/opendive](https://github.com/sahilmahendrakar/opendive) | Python | — | 未说明 | ![stars](https://img.shields.io/github/stars/sahilmahendrakar/opendive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/sahilmahendrakar/opendive?style=flat-square&label=updated) |
 | [sourabhsinha396/opendive](https://github.com/sourabhsinha396/opendive) | Rust | — | 已有订阅、本地模型 | ![stars](https://img.shields.io/github/stars/sourabhsinha396/opendive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/sourabhsinha396/opendive?style=flat-square&label=updated) |
+| [ferdousmikdad/Mikuda](https://github.com/ferdousmikdad/Mikuda) | Rust | 🪟 | Claude、Codex（ChatGPT 订阅）、Gemini、本地 | ![stars](https://img.shields.io/github/stars/ferdousmikdad/Mikuda?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/ferdousmikdad/Mikuda?style=flat-square&label=updated) |
 | [Rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive) | Rust | 🍎 | Gemini Live, OpenAI Realtime, Ollama, Claude, Qwen-VL | ![stars](https://img.shields.io/github/stars/Rikinshah787/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Rikinshah787/open-skydive?style=flat-square&label=updated) |
 | [wr-web/openskydive](https://github.com/wr-web/openskydive) | Python | — | 自训 LoRA | ![stars](https://img.shields.io/github/stars/wr-web/openskydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/wr-web/openskydive?style=flat-square&label=updated) |
 | [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) | Swift | 🍎 | Gemini Live | ![stars](https://img.shields.io/github/stars/abuzar0013/spacedive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/abuzar0013/spacedive?style=flat-square&label=updated) |
@@ -119,6 +123,7 @@ Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架
 - [trycua/cua](https://github.com/trycua/cua) - computer-use 驱动、跨系统沙箱和基准，好几个 agent 用它的 `cua-driver`。
 - [microsoft/OmniParser](https://github.com/microsoft/OmniParser) - 把截图解析成结构化元素，给纯视觉 agent 用。
 - [OpenGCUA/SkyBridge](https://github.com/OpenGCUA/SkyBridge) - 协议桥接工具与 Rust 服务端套件（`sky-bridge-protocol`、`sky-bridge-server-kit`），把官方 macOS `Skydive.app` 经 WebRTC、DataChannel、H.264 `stime` SEI 和 Opus 路由到任意自定义 agent server，支持一键切回官方并内置轨迹回放查看器。
+- [HUST-AI-HYZ/memory-for-skydive](https://github.com/HUST-AI-HYZ/memory-for-skydive) - 给 Skydive 类桌面 agent 加长期记忆，基于 [MIRIX](https://github.com/Mirix-AI/MIRIX)，可接 Freefall、OpenSky、Open-Skydive、DeskDive 和 openskydive。
 
 ### 📊 <a name="benchmarks-and-evaluations"></a>基准与评测
 
@@ -138,6 +143,7 @@ Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架
 | [PallavAg/skydive-mac-cli](https://github.com/PallavAg/skydive-mac-cli) | Swift | macOS 命令行，返回 JSON | 🍎 | ![stars](https://img.shields.io/github/stars/PallavAg/skydive-mac-cli?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/PallavAg/skydive-mac-cli?style=flat-square&label=updated) |
 | [OttoOps/opendyv](https://github.com/OttoOps/opendyv) | Rust | 跨平台 Rust 客户端 | 🍎 🪟 🐧 | ![stars](https://img.shields.io/github/stars/OttoOps/opendyv?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/OttoOps/opendyv?style=flat-square&label=updated) |
 | [Envious-Labs-LLC/skydive-skill](https://github.com/Envious-Labs-LLC/skydive-skill) | Python | Claude Code skill | 🍎 | ![stars](https://img.shields.io/github/stars/Envious-Labs-LLC/skydive-skill?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Envious-Labs-LLC/skydive-skill?style=flat-square&label=updated) |
+| [octer-ai/skydive_worker](https://github.com/octer-ai/skydive_worker) | Python | 飞书工作台和任务队列，接 Skydive | 🍎 | ![stars](https://img.shields.io/github/stars/octer-ai/skydive_worker?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/octer-ai/skydive_worker?style=flat-square&label=updated) |
 
 ### 🔬 <a name="reverse-engineering"></a>逆向分析
 
