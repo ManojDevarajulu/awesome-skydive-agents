@@ -5,7 +5,7 @@
 [![Kordi](https://img.shields.io/badge/Kordi-Realtime_Agent-6d28d9)](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
 
 <p>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-36-0f172a?style=flat-square" width="247" alt="36 open-source Skydive agents"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-37-0f172a?style=flat-square" width="247" alt="37 open-source Skydive agents"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_model_APIs-3-0f172a?style=flat-square" width="180" alt="3 realtime model APIs"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmark-1-0f172a?style=flat-square" width="115" alt="1 benchmark"></a>
   <br>
@@ -42,7 +42,8 @@
 | One app with installers for macOS, Windows and Linux | [saadkamal/opensky](https://github.com/saadkamal/opensky)                                                                                                |
 | Nothing leaves the machine                           | [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive), or [saadkamal/opensky](https://github.com/saadkamal/opensky) with local Qwen3-VL 2B |
 | Linux first                                          | [lymvista/DeskDive](https://github.com/lymvista/DeskDive); [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive) for GNOME on Wayland          |
-| Windows only                                         | [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive), [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit)                                 |
+| Windows only                                         | [simplexai-labs/linger-skydive](https://github.com/simplexai-labs/linger-skydive) | TypeScript, Swift | 🍎 | OpenAI, Claude, Gemini, Codex CLI, OpenAI-compatible VLMs (including local models) | ![stars](https://img.shields.io/github/stars/simplexai-labs/linger-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/simplexai-labs/linger-skydive?style=flat-square&label=updated) |
+| [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive), [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit)                                 |
 | An agent built on one realtime voice session         | [icodehq/icode-dive](https://github.com/icodehq/icode-dive), [zicojiao/opendive](https://github.com/zicojiao/opendive)                                   |
 | The smallest codebase to read                        | [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive), about 900 lines                                                               |
 | The serving side: latency, interruption, GPU         | [SGLive](https://github.com/sgl-project/sglang-omni/tree/main/examples/sglive) in sgl-project/sglang-omni                                                |
