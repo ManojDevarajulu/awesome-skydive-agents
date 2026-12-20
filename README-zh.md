@@ -138,6 +138,7 @@ Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架
 | [PallavAg/skydive-mac-cli](https://github.com/PallavAg/skydive-mac-cli) | Swift | macOS 命令行，返回 JSON | 🍎 | ![stars](https://img.shields.io/github/stars/PallavAg/skydive-mac-cli?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/PallavAg/skydive-mac-cli?style=flat-square&label=updated) |
 | [OttoOps/opendyv](https://github.com/OttoOps/opendyv) | Rust | 跨平台 Rust 客户端 | 🍎 🪟 🐧 | ![stars](https://img.shields.io/github/stars/OttoOps/opendyv?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/OttoOps/opendyv?style=flat-square&label=updated) |
 | [Envious-Labs-LLC/skydive-skill](https://github.com/Envious-Labs-LLC/skydive-skill) | Python | Claude Code skill | 🍎 | ![stars](https://img.shields.io/github/stars/Envious-Labs-LLC/skydive-skill?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Envious-Labs-LLC/skydive-skill?style=flat-square&label=updated) |
+| [octer-ai/skydive_worker](https://github.com/octer-ai/skydive_worker) | Python | 为 Skydive 提供飞书收件箱、任务队列和本地记忆 | 🍎 | ![stars](https://img.shields.io/github/stars/octer-ai/skydive_worker?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/octer-ai/skydive_worker?style=flat-square&label=updated) |
 
 ### 🔬 <a name="reverse-engineering"></a>逆向分析
 
