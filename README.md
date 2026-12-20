@@ -21,6 +21,10 @@
 
 ## <a name="news"></a>News
 
+- **[2026-12-19]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.3 through v0.9.5, adding multi-monitor support and ChatGPT connection fixes.
+- **[2026-12-19]** [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 splits four desktop backends, adds a terminal console and a JSON CLI.
+- **[2026-12-19]** [SkyBridge](https://github.com/OpenGCUA/SkyBridge) tags v0.1.0, its first release.
+- **[2026-12-18]** OpenAI brings Skydive to Windows and opens a free one-hour-per-week trial for Plus and Business Standard users through January 2.
 - **[2026-12-17]** [Freefall](https://github.com/walidboulanouar/freefall) 0.3.0 adds optional full-duplex Live voice.
 - **[2026-12-17]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 drops text models and keeps only realtime session models.
 - **[2026-12-17]** BIGAI releases [Doppio](https://github.com/bigai-nlco/Doppio), a full-duplex agent.

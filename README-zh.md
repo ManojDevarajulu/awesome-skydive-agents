@@ -21,6 +21,10 @@
 
 ## <a name="news"></a>动态
 
+- **[2026-12-19]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.3 到 v0.9.5，加入多显示器支持，修复 ChatGPT 连接。
+- **[2026-12-19]** [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 拆分四个桌面后端，加入终端控制台和 JSON CLI。
+- **[2026-12-19]** [SkyBridge](https://github.com/OpenGCUA/SkyBridge) 打出 v0.1.0 标签，首个正式发布。
+- **[2026-12-18]** OpenAI 把 Skydive 推到 Windows，并向 Plus 和 Business Standard 用户开放每周一小时免费试用，到 1 月 2 日截止。
 - **[2026-12-17]** [Freefall](https://github.com/walidboulanouar/freefall) 0.3.0 加入可选的全双工 Live 语音。
 - **[2026-12-17]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 删掉文本模型，只接实时会话模型。
 - **[2026-12-17]** BIGAI 发布全双工的 [Doppio](https://github.com/bigai-nlco/Doppio)。
