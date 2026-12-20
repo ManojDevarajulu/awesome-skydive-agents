@@ -21,6 +21,7 @@
 
 ## <a name="news"></a>News
 
+- **[2026-12-20]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 replaces the Dive Bar with a draggable orb and adds AI cursor and keyboard action feedback overlays.
 - **[2026-12-19]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.3 through v0.9.5, adding multi-monitor support and ChatGPT connection fixes.
 - **[2026-12-19]** [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 splits four desktop backends, adds a terminal console and a JSON CLI.
 - **[2026-12-19]** [SkyBridge](https://github.com/OpenGCUA/SkyBridge) tags v0.1.0, its first release.
@@ -32,7 +33,6 @@
 - **[2026-12-16]** [Freefall](https://github.com/walidboulanouar/freefall) goes from about 10.9k to 19.3k stars in one day.
 - **[2026-12-16]** [joyride](https://github.com/fundotinc/joyride) brings Skydive to Android.
 - **[2026-12-15]** Most open-source alternatives are created, [Freefall](https://github.com/walidboulanouar/freefall) among them.
-- **[2026-12-14]** OpenAI releases Skydive in the ChatGPT macOS app for Pro and Business Premium. [OpenSky](https://github.com/saadkamal/opensky) is created the same day.
 
 ## <a name="start-here"></a>Start Here
 

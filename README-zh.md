@@ -21,6 +21,7 @@
 
 ## <a name="news"></a>动态
 
+- **[2026-12-20]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 用可拖拽悬浮球取代 Dive Bar 面板，加入 AI 光标和键盘动作反馈叠加层。
 - **[2026-12-19]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.3 到 v0.9.5，加入多显示器支持，修复 ChatGPT 连接。
 - **[2026-12-19]** [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 拆分四个桌面后端，加入终端控制台和 JSON CLI。
 - **[2026-12-19]** [SkyBridge](https://github.com/OpenGCUA/SkyBridge) 打出 v0.1.0 标签，首个正式发布。
@@ -32,7 +33,6 @@
 - **[2026-12-16]** [Freefall](https://github.com/walidboulanouar/freefall) 一天内从约 1.09 万星涨到 1.93 万星。
 - **[2026-12-16]** [joyride](https://github.com/fundotinc/joyride) 把 Skydive 带到安卓。
 - **[2026-12-15]** 大部分开源替代品在这一天建仓，包括 [Freefall](https://github.com/walidboulanouar/freefall)。
-- **[2026-12-14]** OpenAI 在 ChatGPT macOS 应用里发布 Skydive，只对 Pro 和 Business Premium 开放。[OpenSky](https://github.com/saadkamal/opensky) 当天建仓。
 
 ## <a name="start-here"></a>从哪里开始
 
