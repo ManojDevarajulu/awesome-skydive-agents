@@ -5,7 +5,7 @@
 [![Kordi](https://img.shields.io/badge/Kordi-Realtime_Agent-6d28d9)](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
 
 <p>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90_Skydive_agent-36-0f172a?style=flat-square" width="180" alt="36 开源 Skydive agent"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90_Skydive_agent-38-0f172a?style=flat-square" width="180" alt="38 开源 Skydive agent"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%97%B6%E6%A8%A1%E5%9E%8B%E6%8E%A5%E5%8F%A3-3-0f172a?style=flat-square" width="123" alt="3 实时模型接口"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/%E5%9F%BA%E5%87%86-1-0f172a?style=flat-square" width="65" alt="1 基准"></a>
   <br>
@@ -21,6 +21,9 @@
 
 ## <a name="news"></a>动态
 
+- **[2026-12-21]** [SkyDuplex](https://github.com/lose4578/skyduplex) 开源 4B 全双工 computer-use 模型权重，基于 Qwen3.5 训练，视觉流和实时操作直接写入权重，不是 agent 外壳。
+- **[2026-12-21]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.6 到 v0.9.9，加入动作验证：检查滚动是否生效、输入是否改变了字段。
+- **[2026-12-21]** [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.0 到 v0.5.5，加入用户指针接管、跨平台光标滑动和跨显示器拖拽叠加层。
 - **[2026-12-20]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 用可拖拽悬浮球取代 Dive Bar 面板，加入 AI 光标和键盘动作反馈叠加层。
 - **[2026-12-19]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.3 到 v0.9.5，加入多显示器支持，修复 ChatGPT 连接。
 - **[2026-12-19]** [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 拆分四个桌面后端，加入终端控制台和 JSON CLI。
@@ -30,9 +33,6 @@
 - **[2026-12-17]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 删掉文本模型，只接实时会话模型。
 - **[2026-12-17]** BIGAI 发布全双工的 [Doppio](https://github.com/bigai-nlco/Doppio)。
 - **[2026-12-17]** Singular Intelligence 发布 [Skysurf](https://x.com/jianxliao/status/2133736734785433688) 演示，没有代码。
-- **[2026-12-16]** [Freefall](https://github.com/walidboulanouar/freefall) 一天内从约 1.09 万星涨到 1.93 万星。
-- **[2026-12-16]** [joyride](https://github.com/fundotinc/joyride) 把 Skydive 带到安卓。
-- **[2026-12-15]** 大部分开源替代品在这一天建仓，包括 [Freefall](https://github.com/walidboulanouar/freefall)。
 
 ## <a name="start-here"></a>从哪里开始
 
@@ -102,10 +102,12 @@
 | [Rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive) | Rust | 🍎 | Gemini Live, OpenAI Realtime, Ollama, Claude, Qwen-VL | ![stars](https://img.shields.io/github/stars/Rikinshah787/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Rikinshah787/open-skydive?style=flat-square&label=updated) |
 | [wr-web/openskydive](https://github.com/wr-web/openskydive) | Python | — | 自训 LoRA | ![stars](https://img.shields.io/github/stars/wr-web/openskydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/wr-web/openskydive?style=flat-square&label=updated) |
 | [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) | Swift | 🍎 | Gemini Live | ![stars](https://img.shields.io/github/stars/abuzar0013/spacedive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/abuzar0013/spacedive?style=flat-square&label=updated) |
+| [simplexai-labs/linger-skydive](https://github.com/simplexai-labs/linger-skydive) | TypeScript, Swift | 🍎 | OpenAI、Claude、Gemini、Codex CLI、兼容 OpenAI API 的 VLM（含本地模型） | ![stars](https://img.shields.io/github/stars/simplexai-labs/linger-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/simplexai-labs/linger-skydive?style=flat-square&label=updated) |
 | [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive) | Python | 🪟 | 未说明 | ![stars](https://img.shields.io/github/stars/Ray-zuo/DeepDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Ray-zuo/DeepDive?style=flat-square&label=updated) |
 | [Nexting-ai/open-skydive](https://github.com/Nexting-ai/open-skydive) | Swift | 🍎 | 用户自己的 Codex 或 Claude agent | ![stars](https://img.shields.io/github/stars/Nexting-ai/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Nexting-ai/open-skydive?style=flat-square&label=updated) |
 | [yang-yizhe/OpenDive](https://github.com/yang-yizhe/OpenDive) | Swift | 🍎 | 自带密钥 | ![stars](https://img.shields.io/github/stars/yang-yizhe/OpenDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/yang-yizhe/OpenDive?style=flat-square&label=updated) |
 | [starixs/SeedDive](https://github.com/starixs/SeedDive) | Python | 🍎 | Doubao Seed | ![stars](https://img.shields.io/github/stars/starixs/SeedDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/starixs/SeedDive?style=flat-square&label=updated) |
+| [anycua/kalino](https://github.com/anycua/kalino) | Python, Swift | 🍎 🐧 | ChatGPT 登录、Claude、DeepSeek、Gemini、OpenAI、自托管 Qwen4 | ![stars](https://img.shields.io/github/stars/anycua/kalino?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/anycua/kalino?style=flat-square&label=updated) |
 
 ### 🗣️ <a name="realtime-model-apis"></a>实时模型接口
 

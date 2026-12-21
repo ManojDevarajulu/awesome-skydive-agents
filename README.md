@@ -5,7 +5,7 @@
 [![Kordi](https://img.shields.io/badge/Kordi-Realtime_Agent-6d28d9)](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
 
 <p>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-36-0f172a?style=flat-square" width="247" alt="36 open-source Skydive agents"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-38-0f172a?style=flat-square" width="247" alt="38 open-source Skydive agents"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_model_APIs-3-0f172a?style=flat-square" width="180" alt="3 realtime model APIs"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmark-1-0f172a?style=flat-square" width="115" alt="1 benchmark"></a>
   <br>
@@ -21,6 +21,9 @@
 
 ## <a name="news"></a>News
 
+- **[2026-12-21]** [SkyDuplex](https://github.com/lose4578/skyduplex) releases open weights for a 4B full-duplex computer-use model trained into Qwen3.5, with native visual streaming and realtime action built into the weights.
+- **[2026-12-21]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.6 through v0.9.9, adding action verification that checks whether scrolls moved and typing changed the field.
+- **[2026-12-21]** [iCode Dive](https://github.com/icodehq/icode-dive) ships v0.5.0 through v0.5.5, adding user pointer takeover, cross-platform cursor glide and cross-monitor drag overlays.
 - **[2026-12-20]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 replaces the Dive Bar with a draggable orb and adds AI cursor and keyboard action feedback overlays.
 - **[2026-12-19]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.3 through v0.9.5, adding multi-monitor support and ChatGPT connection fixes.
 - **[2026-12-19]** [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 splits four desktop backends, adds a terminal console and a JSON CLI.
@@ -30,9 +33,6 @@
 - **[2026-12-17]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 drops text models and keeps only realtime session models.
 - **[2026-12-17]** BIGAI releases [Doppio](https://github.com/bigai-nlco/Doppio), a full-duplex agent.
 - **[2026-12-17]** Singular Intelligence posts the [Skysurf](https://x.com/jianxliao/status/2133736734785433688) demo, with no code.
-- **[2026-12-16]** [Freefall](https://github.com/walidboulanouar/freefall) goes from about 10.9k to 19.3k stars in one day.
-- **[2026-12-16]** [joyride](https://github.com/fundotinc/joyride) brings Skydive to Android.
-- **[2026-12-15]** Most open-source alternatives are created, [Freefall](https://github.com/walidboulanouar/freefall) among them.
 
 ## <a name="start-here"></a>Start Here
 
@@ -102,10 +102,12 @@ Independent agents that watch the screen, listen and act on the desktop or phone
 | [Rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive) | Rust | 🍎 | Gemini Live, OpenAI Realtime, Ollama, Claude, Qwen-VL | ![stars](https://img.shields.io/github/stars/Rikinshah787/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Rikinshah787/open-skydive?style=flat-square&label=updated) |
 | [wr-web/openskydive](https://github.com/wr-web/openskydive) | Python | — | Self-trained LoRA | ![stars](https://img.shields.io/github/stars/wr-web/openskydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/wr-web/openskydive?style=flat-square&label=updated) |
 | [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) | Swift | 🍎 | Gemini Live | ![stars](https://img.shields.io/github/stars/abuzar0013/spacedive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/abuzar0013/spacedive?style=flat-square&label=updated) |
+| [simplexai-labs/linger-skydive](https://github.com/simplexai-labs/linger-skydive) | TypeScript, Swift | 🍎 | OpenAI, Claude, Gemini, Codex CLI, OpenAI-compatible VLMs (including local models) | ![stars](https://img.shields.io/github/stars/simplexai-labs/linger-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/simplexai-labs/linger-skydive?style=flat-square&label=updated) |
 | [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive) | Python | 🪟 | Not stated | ![stars](https://img.shields.io/github/stars/Ray-zuo/DeepDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Ray-zuo/DeepDive?style=flat-square&label=updated) |
 | [Nexting-ai/open-skydive](https://github.com/Nexting-ai/open-skydive) | Swift | 🍎 | The user's own Codex or Claude agent | ![stars](https://img.shields.io/github/stars/Nexting-ai/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Nexting-ai/open-skydive?style=flat-square&label=updated) |
 | [yang-yizhe/OpenDive](https://github.com/yang-yizhe/OpenDive) | Swift | 🍎 | Bring your own key | ![stars](https://img.shields.io/github/stars/yang-yizhe/OpenDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/yang-yizhe/OpenDive?style=flat-square&label=updated) |
 | [starixs/SeedDive](https://github.com/starixs/SeedDive) | Python | 🍎 | Doubao Seed | ![stars](https://img.shields.io/github/stars/starixs/SeedDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/starixs/SeedDive?style=flat-square&label=updated) |
+| [anycua/kalino](https://github.com/anycua/kalino) | Python, Swift | 🍎 🐧 | ChatGPT sign-in, Claude, DeepSeek, Gemini, OpenAI, self-hosted Qwen4 | ![stars](https://img.shields.io/github/stars/anycua/kalino?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/anycua/kalino?style=flat-square&label=updated) |
 
 ### 🗣️ <a name="realtime-model-apis"></a>Realtime Model APIs
 
