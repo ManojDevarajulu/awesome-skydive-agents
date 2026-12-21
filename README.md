@@ -5,7 +5,7 @@
 [![Kordi](https://img.shields.io/badge/Kordi-Realtime_Agent-6d28d9)](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
 
 <p>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-36-0f172a?style=flat-square" width="247" alt="36 open-source Skydive agents"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-37-0f172a?style=flat-square" width="247" alt="37 open-source Skydive agents"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_model_APIs-3-0f172a?style=flat-square" width="180" alt="3 realtime model APIs"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmark-1-0f172a?style=flat-square" width="115" alt="1 benchmark"></a>
   <br>
@@ -106,6 +106,7 @@ Independent agents that watch the screen, listen and act on the desktop or phone
 | [Nexting-ai/open-skydive](https://github.com/Nexting-ai/open-skydive) | Swift | 🍎 | The user's own Codex or Claude agent | ![stars](https://img.shields.io/github/stars/Nexting-ai/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Nexting-ai/open-skydive?style=flat-square&label=updated) |
 | [yang-yizhe/OpenDive](https://github.com/yang-yizhe/OpenDive) | Swift | 🍎 | Bring your own key | ![stars](https://img.shields.io/github/stars/yang-yizhe/OpenDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/yang-yizhe/OpenDive?style=flat-square&label=updated) |
 | [starixs/SeedDive](https://github.com/starixs/SeedDive) | Python | 🍎 | Doubao Seed | ![stars](https://img.shields.io/github/stars/starixs/SeedDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/starixs/SeedDive?style=flat-square&label=updated) |
+| [anycua/kalino](https://github.com/anycua/kalino) | Python, Swift | 🍎 🐧 | ChatGPT sign-in, Claude, DeepSeek, Gemini, OpenAI, self-hosted Qwen4 | ![stars](https://img.shields.io/github/stars/anycua/kalino?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/anycua/kalino?style=flat-square&label=updated) |
 
 ### 🗣️ <a name="realtime-model-apis"></a>Realtime Model APIs
 
