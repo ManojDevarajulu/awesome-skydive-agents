@@ -21,6 +21,8 @@
 
 ## <a name="news"></a>News
 
+- **[2026-12-22]** [iCode Dive](https://github.com/icodehq/icode-dive) ships v0.5.6 through v0.5.8, adding cross-platform accessibility targeting and a resilient action loop.
+- **[2026-12-21]** [DeskDive](https://github.com/lymvista/DeskDive) ships v0.4.1 and v0.4.2, adding optional local screen recording, Russian and German UI locales, macOS IME composition in the command pill, and Windows foreground-launch reconciliation.
 - **[2026-12-21]** [SkyDuplex](https://github.com/lose4578/skyduplex) releases open weights for a 4B full-duplex computer-use model trained into Qwen3.5, with native visual streaming and realtime action built into the weights.
 - **[2026-12-21]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.6 through v0.9.9, adding action verification that checks whether scrolls moved and typing changed the field.
 - **[2026-12-21]** [iCode Dive](https://github.com/icodehq/icode-dive) ships v0.5.0 through v0.5.5, adding user pointer takeover, cross-platform cursor glide and cross-monitor drag overlays.
@@ -31,8 +33,6 @@
 - **[2026-12-18]** OpenAI brings Skydive to Windows and opens a free one-hour-per-week trial for Plus and Business Standard users through January 2.
 - **[2026-12-17]** [Freefall](https://github.com/walidboulanouar/freefall) 0.3.0 adds optional full-duplex Live voice.
 - **[2026-12-17]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 drops text models and keeps only realtime session models.
-- **[2026-12-17]** BIGAI releases [Doppio](https://github.com/bigai-nlco/Doppio), a full-duplex agent.
-- **[2026-12-17]** Singular Intelligence posts the [Skysurf](https://x.com/jianxliao/status/2133736734785433688) demo, with no code.
 
 ## <a name="start-here"></a>Start Here
 
