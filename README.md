@@ -108,6 +108,7 @@ Independent agents that watch the screen, listen and act on the desktop or phone
 | [yang-yizhe/OpenDive](https://github.com/yang-yizhe/OpenDive) | Swift | 🍎 | Bring your own key | ![stars](https://img.shields.io/github/stars/yang-yizhe/OpenDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/yang-yizhe/OpenDive?style=flat-square&label=updated) |
 | [starixs/SeedDive](https://github.com/starixs/SeedDive) | Python | 🍎 | Doubao Seed | ![stars](https://img.shields.io/github/stars/starixs/SeedDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/starixs/SeedDive?style=flat-square&label=updated) |
 | [anycua/kalino](https://github.com/anycua/kalino) | Python, Swift | 🍎 🐧 | ChatGPT sign-in, Claude, DeepSeek, Gemini, OpenAI, self-hosted Qwen4 | ![stars](https://img.shields.io/github/stars/anycua/kalino?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/anycua/kalino?style=flat-square&label=updated) |
+| [nhtera/oxidive](https://github.com/nhtera/oxidive) | Rust, Swift | 🍎 | Gemini Live (default); any OpenAI-compatible API, including local Ollama / LM Studio; signed-in Claude Code or Codex | ![stars](https://img.shields.io/github/stars/nhtera/oxidive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/nhtera/oxidive?style=flat-square&label=updated) |
 
 ### 🗣️ <a name="realtime-model-apis"></a>Realtime Model APIs
 
