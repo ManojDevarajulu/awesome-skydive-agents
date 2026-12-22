@@ -21,6 +21,8 @@
 
 ## <a name="news"></a>动态
 
+- **[2026-12-22]** [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.6 到 v0.5.8，加入跨平台无障碍定位和弹性动作循环。
+- **[2026-12-21]** [DeskDive](https://github.com/lymvista/DeskDive) 连发 v0.4.1 和 v0.4.2，加入可选的本地录屏、俄语和德语界面、macOS 输入法行内组合和 Windows 前台启动协调。
 - **[2026-12-21]** [SkyDuplex](https://github.com/lose4578/skyduplex) 开源 4B 全双工 computer-use 模型权重，基于 Qwen3.5 训练，视觉流和实时操作直接写入权重，不是 agent 外壳。
 - **[2026-12-21]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.6 到 v0.9.9，加入动作验证：检查滚动是否生效、输入是否改变了字段。
 - **[2026-12-21]** [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.0 到 v0.5.5，加入用户指针接管、跨平台光标滑动和跨显示器拖拽叠加层。
@@ -31,8 +33,6 @@
 - **[2026-12-18]** OpenAI 把 Skydive 推到 Windows，并向 Plus 和 Business Standard 用户开放每周一小时免费试用，到 1 月 2 日截止。
 - **[2026-12-17]** [Freefall](https://github.com/walidboulanouar/freefall) 0.3.0 加入可选的全双工 Live 语音。
 - **[2026-12-17]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 删掉文本模型，只接实时会话模型。
-- **[2026-12-17]** BIGAI 发布全双工的 [Doppio](https://github.com/bigai-nlco/Doppio)。
-- **[2026-12-17]** Singular Intelligence 发布 [Skysurf](https://x.com/jianxliao/status/2133736734785433688) 演示，没有代码。
 
 ## <a name="start-here"></a>从哪里开始
 
