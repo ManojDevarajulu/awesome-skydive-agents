@@ -108,6 +108,7 @@
 | [yang-yizhe/OpenDive](https://github.com/yang-yizhe/OpenDive) | Swift | 🍎 | 自带密钥 | ![stars](https://img.shields.io/github/stars/yang-yizhe/OpenDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/yang-yizhe/OpenDive?style=flat-square&label=updated) |
 | [starixs/SeedDive](https://github.com/starixs/SeedDive) | Python | 🍎 | Doubao Seed | ![stars](https://img.shields.io/github/stars/starixs/SeedDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/starixs/SeedDive?style=flat-square&label=updated) |
 | [anycua/kalino](https://github.com/anycua/kalino) | Python, Swift | 🍎 🐧 | ChatGPT 登录、Claude、DeepSeek、Gemini、OpenAI、自托管 Qwen4 | ![stars](https://img.shields.io/github/stars/anycua/kalino?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/anycua/kalino?style=flat-square&label=updated) |
+| [nhtera/oxidive](https://github.com/nhtera/oxidive) | Rust, Swift | 🍎 | Gemini Live（默认）；任意兼容 OpenAI 的 API，含本地 Ollama / LM Studio；已登录的 Claude Code 或 Codex | ![stars](https://img.shields.io/github/stars/nhtera/oxidive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/nhtera/oxidive?style=flat-square&label=updated) |
 
 ### 🗣️ <a name="realtime-model-apis"></a>实时模型接口
 
