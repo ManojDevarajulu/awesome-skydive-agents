@@ -21,18 +21,18 @@
 
 ## <a name="news"></a>动态
 
+- **[2026-12-23]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.10 和 v0.9.11，加入多显示器支持、抗噪拾音和任务执行中对屏幕变化的容错。
+- **[2026-12-23]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.28 到 v0.12.32，加入自适应宽度悬浮条、破坏性操作后的验证确认、删除确认卡片和跨会话中断的长任务记忆。
+- **[2026-12-23]** [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.7.12 到 v0.8.0，加入 Linux Wayland 分数缩放、不调模型的网页 URL 解析、深水玻璃风格界面，许可证改为 Apache-2.0。
+- **[2026-12-23]** [Kalino](https://github.com/anycua/kalino) v0.2.0 用 Rust 重写核心，整合为单个二进制文件。
+- **[2026-12-23]** [colonelpanic8/freefall](https://github.com/colonelpanic8/freefall) 连发 v0.15.0 到 v0.18.0，加入经 WebDriverAgent 的 iOS 模式、LG webOS 电视后端和持续规划模式。
+- **[2026-12-22]** [Skydive-Neo](https://arxiv.org/abs/2612.36607)，港大、科大、NUS、清华、北大、浙大合作论文，在冻结的 27B VLM 上训练因果音频适配器和 CrossLink 端口，实现 470 ms 全双工桌面控制，在 OSWorld-Verified 上接近 Skydive。
 - **[2026-12-22]** [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.6 到 v0.5.8，加入跨平台无障碍定位和弹性动作循环。
 - **[2026-12-21]** [DeskDive](https://github.com/lymvista/DeskDive) 连发 v0.4.1 和 v0.4.2，加入可选的本地录屏、俄语和德语界面、macOS 输入法行内组合和 Windows 前台启动协调。
 - **[2026-12-21]** [SkyDuplex](https://github.com/lose4578/skyduplex) 开源 4B 全双工 computer-use 模型权重，基于 Qwen3.5 训练，视觉流和实时操作直接写入权重，不是 agent 外壳。
 - **[2026-12-21]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.6 到 v0.9.9，加入动作验证：检查滚动是否生效、输入是否改变了字段。
 - **[2026-12-21]** [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.0 到 v0.5.5，加入用户指针接管、跨平台光标滑动和跨显示器拖拽叠加层。
 - **[2026-12-20]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 用可拖拽悬浮球取代 Dive Bar 面板，加入 AI 光标和键盘动作反馈叠加层。
-- **[2026-12-19]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.3 到 v0.9.5，加入多显示器支持，修复 ChatGPT 连接。
-- **[2026-12-19]** [DeskDive](https://github.com/lymvista/DeskDive) v0.4.0 拆分四个桌面后端，加入终端控制台和 JSON CLI。
-- **[2026-12-19]** [SkyBridge](https://github.com/OpenGCUA/SkyBridge) 打出 v0.1.0 标签，首个正式发布。
-- **[2026-12-18]** OpenAI 把 Skydive 推到 Windows，并向 Plus 和 Business Standard 用户开放每周一小时免费试用，到 1 月 2 日截止。
-- **[2026-12-17]** [Freefall](https://github.com/walidboulanouar/freefall) 0.3.0 加入可选的全双工 Live 语音。
-- **[2026-12-17]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.3.2 删掉文本模型，只接实时会话模型。
 
 ## <a name="start-here"></a>从哪里开始
 
