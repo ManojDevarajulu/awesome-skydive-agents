@@ -21,6 +21,10 @@
 
 ## <a name="news"></a>News
 
+- **[2026-12-24]** [Oxidive](https://github.com/nhtera/oxidive) ships v0.12.33 and v0.12.34, adding screen reading between model calls, cross-screen memory that survives conversation cuts, countdown awareness, form field verification before submit, and Mac audio listening.
+- **[2026-12-24]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.12 and v0.9.13, fixing Apple silicon scrolling, adding GNOME click support, Windows ARM speech acceleration, and proxy support for restricted networks.
+- **[2026-12-24]** [Dive Makeup](https://github.com/web-casa/divemakeup) ships v0.9.0 and v0.9.1, redesigning the UI with a Nordic sculpted ceramic theme, a 3-state floating island, a consolidated 3-tab control center, Windows 10 iGPU fallback, and personal instructions.
+- **[2026-12-24]** [MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) ships a Windows preview with light, dark and glass themes, and a security fix blocking cross-site requests to the local API.
 - **[2026-12-23]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.10 and v0.9.11, adding multi-monitor support, noise-resistant listening, and resilience to on-screen changes during tasks.
 - **[2026-12-23]** [Oxidive](https://github.com/nhtera/oxidive) ships v0.12.28 through v0.12.32, adding an adaptive-width bar, verification after destructive actions, deletion confirmation cards, and long-task memory across conversation cuts.
 - **[2026-12-23]** [Dive Makeup](https://github.com/web-casa/divemakeup) ships v0.7.12 through v0.8.0, adding Linux Wayland fractional scaling, web-app URL resolution without an LLM call, a deep-water glass UI, and a license change to Apache-2.0.
@@ -29,10 +33,6 @@
 - **[2026-12-22]** [Skydive-Neo](https://arxiv.org/abs/2612.36607), a paper from HKU, HKUST, NUS, Tsinghua, PKU and Zhejiang, trains a causal audio adapter and CrossLink ports on a frozen 27B VLM for full-duplex desktop control at 470 ms, approaching Skydive on OSWorld-Verified.
 - **[2026-12-22]** [iCode Dive](https://github.com/icodehq/icode-dive) ships v0.5.6 through v0.5.8, adding cross-platform accessibility targeting and a resilient action loop.
 - **[2026-12-21]** [DeskDive](https://github.com/lymvista/DeskDive) ships v0.4.1 and v0.4.2, adding optional local screen recording, Russian and German UI locales, macOS IME composition in the command pill, and Windows foreground-launch reconciliation.
-- **[2026-12-21]** [SkyDuplex](https://github.com/lose4578/skyduplex) releases open weights for a 4B full-duplex computer-use model trained into Qwen3.5, with native visual streaming and realtime action built into the weights.
-- **[2026-12-21]** [OpenSky](https://github.com/saadkamal/opensky) ships v0.9.6 through v0.9.9, adding action verification that checks whether scrolls moved and typing changed the field.
-- **[2026-12-21]** [iCode Dive](https://github.com/icodehq/icode-dive) ships v0.5.0 through v0.5.5, adding user pointer takeover, cross-platform cursor glide and cross-monitor drag overlays.
-- **[2026-12-20]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 replaces the Dive Bar with a draggable orb and adds AI cursor and keyboard action feedback overlays.
 
 ## <a name="start-here"></a>Start Here
 

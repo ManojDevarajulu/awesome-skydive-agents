@@ -21,6 +21,10 @@
 
 ## <a name="news"></a>动态
 
+- **[2026-12-24]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.33 和 v0.12.34，加入模型思考间隙的屏幕持续读取、跨会话中断的屏幕记忆、倒计时感知、表单提交前字段复核和 Mac 系统音频监听。
+- **[2026-12-24]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.12 和 v0.9.13，修复 Apple silicon 滚动、加入 GNOME 点击支持、Windows ARM 语音加速和受限网络代理支持。
+- **[2026-12-24]** [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.9.0 和 v0.9.1，以北欧雕刻陶瓷风格重新设计界面，加入三态悬浮岛、三合一控制中心、Windows 10 核显回退和个人指令文件。
+- **[2026-12-24]** [MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) 发布 Windows 预览版，加入浅色、深色和玻璃主题，修复本地 API 跨站请求安全漏洞。
 - **[2026-12-23]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.10 和 v0.9.11，加入多显示器支持、抗噪拾音和任务执行中对屏幕变化的容错。
 - **[2026-12-23]** [Oxidive](https://github.com/nhtera/oxidive) 连发 v0.12.28 到 v0.12.32，加入自适应宽度悬浮条、破坏性操作后的验证确认、删除确认卡片和跨会话中断的长任务记忆。
 - **[2026-12-23]** [Dive Makeup](https://github.com/web-casa/divemakeup) 连发 v0.7.12 到 v0.8.0，加入 Linux Wayland 分数缩放、不调模型的网页 URL 解析、深水玻璃风格界面，许可证改为 Apache-2.0。
@@ -29,10 +33,6 @@
 - **[2026-12-22]** [Skydive-Neo](https://arxiv.org/abs/2612.36607)，港大、科大、NUS、清华、北大、浙大合作论文，在冻结的 27B VLM 上训练因果音频适配器和 CrossLink 端口，实现 470 ms 全双工桌面控制，在 OSWorld-Verified 上接近 Skydive。
 - **[2026-12-22]** [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.6 到 v0.5.8，加入跨平台无障碍定位和弹性动作循环。
 - **[2026-12-21]** [DeskDive](https://github.com/lymvista/DeskDive) 连发 v0.4.1 和 v0.4.2，加入可选的本地录屏、俄语和德语界面、macOS 输入法行内组合和 Windows 前台启动协调。
-- **[2026-12-21]** [SkyDuplex](https://github.com/lose4578/skyduplex) 开源 4B 全双工 computer-use 模型权重，基于 Qwen3.5 训练，视觉流和实时操作直接写入权重，不是 agent 外壳。
-- **[2026-12-21]** [OpenSky](https://github.com/saadkamal/opensky) 连发 v0.9.6 到 v0.9.9，加入动作验证：检查滚动是否生效、输入是否改变了字段。
-- **[2026-12-21]** [iCode Dive](https://github.com/icodehq/icode-dive) 连发 v0.5.0 到 v0.5.5，加入用户指针接管、跨平台光标滑动和跨显示器拖拽叠加层。
-- **[2026-12-20]** [iCode Dive](https://github.com/icodehq/icode-dive) v0.4.0 用可拖拽悬浮球取代 Dive Bar 面板，加入 AI 光标和键盘动作反馈叠加层。
 
 ## <a name="start-here"></a>从哪里开始
 
