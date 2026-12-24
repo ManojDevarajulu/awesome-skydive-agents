@@ -5,7 +5,7 @@
 [![Kordi](https://img.shields.io/badge/Kordi-Realtime_Agent-6d28d9)](https://kordi.ai/g/kordi_gi_mdQJBEmHErtKzx7YUltcjjZUrPSCb5Oxjy1qFpAAotw)
 
 <p>
-  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-39-0f172a?style=flat-square" width="247" alt="39 open-source Skydive agents"></a>
+  <a href="#desktop-agents"><img src="https://img.shields.io/badge/open--source_Skydive_agents-40-0f172a?style=flat-square" width="247" alt="40 open-source Skydive agents"></a>
   <a href="#realtime-model-apis"><img src="https://img.shields.io/badge/realtime_model_APIs-3-0f172a?style=flat-square" width="180" alt="3 realtime model APIs"></a>
   <a href="#benchmarks-and-evaluations"><img src="https://img.shields.io/badge/benchmark-1-0f172a?style=flat-square" width="115" alt="1 benchmark"></a>
   <br>
