@@ -359,8 +359,8 @@ Parts that Skydive agents are assembled from but that are not complete agents th
 
 Benchmarks that score agents on tasks where timing decides success.
 
-- [Realtime-Bench](https://realtimeagents.org/) - The first benchmark designed for long-horizon interactive computer-use tasks. Version 1.5 includes 15 challenging tasks on a computer screen, created from real-world scenarios in life, work and games, and tests both System 1 and System 2 capabilities. Skydive can consistently solve only 33.3% of them. ([Leaderboard](https://realtimeagents.org/leaderboard/), [Paper](https://arxiv.org/abs/2610.22155), [Code](https://github.com/RealtimeAgents/Realtime-Bench))
-  <br><a href="https://realtimeagents.org/skydive-index/?project=Realtime-Bench"><img src="https://realtimeagents.org/skydive-index/realtime-bench.webp" width="320" alt="Realtime-Bench demo"></a>
+- [RealtimeAgents/Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) - The first benchmark designed for long-horizon interactive computer-use tasks. Version 1.5 includes 15 challenging tasks on a computer screen, created from real-world scenarios in life, work and games, and tests both System 1 and System 2 capabilities. Skydive can consistently solve only 33.3% of them. ([Leaderboard](https://realtimeagents.org/leaderboard/), [Paper](https://arxiv.org/abs/2610.22155))
+  <br><a href="https://realtimeagents.org/skydive-index/?project=RealtimeAgents%2FRealtime-Bench"><img src="https://realtimeagents.org/skydive-index/realtimeagents--realtime-bench.webp" width="320" alt="Realtime-Bench demo"></a>
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - Fifty browser games that keep running while the agent thinks, with a leaderboard.
   <br><a href="https://realtimeagents.org/skydive-index/?project=waple0820%2Fskydive-game-bench"><img src="https://realtimeagents.org/skydive-index/waple0820--skydive-game-bench.webp" width="320" alt="skydive-game-bench demo"></a>
 - [lexmount/livestage](https://github.com/lexmount/livestage) - Tests whether agents finish computer tasks and react correctly when interrupted by speech.

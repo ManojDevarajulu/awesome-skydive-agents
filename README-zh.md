@@ -359,8 +359,8 @@ Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架
 
 在"时机决定成败"的任务上给 agent 打分的基准。
 
-- [Realtime-Bench](https://realtimeagents.org/) - 首个面向长程交互式电脑操作任务的基准。1.5 版包含 15 个高难度的屏幕任务，取自生活、工作和游戏中的真实场景，同时考验 System 1 和 System 2 能力。Skydive 只能稳定解决其中的 33.3%。（[排行榜](https://realtimeagents.org/leaderboard/)、[论文](https://arxiv.org/abs/2610.22155)、[代码](https://github.com/RealtimeAgents/Realtime-Bench)）
-  <br><a href="https://realtimeagents.org/skydive-index/?project=Realtime-Bench"><img src="https://realtimeagents.org/skydive-index/realtime-bench.webp" width="320" alt="Realtime-Bench demo"></a>
+- [RealtimeAgents/Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) - 首个面向长程交互式电脑操作任务的基准。1.5 版包含 15 个高难度的屏幕任务，取自生活、工作和游戏中的真实场景，同时考验 System 1 和 System 2 能力。Skydive 只能稳定解决其中的 33.3%。（[排行榜](https://realtimeagents.org/leaderboard/)、[论文](https://arxiv.org/abs/2610.22155)）
+  <br><a href="https://realtimeagents.org/skydive-index/?project=RealtimeAgents%2FRealtime-Bench"><img src="https://realtimeagents.org/skydive-index/realtimeagents--realtime-bench.webp" width="320" alt="Realtime-Bench demo"></a>
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - 五十个浏览器游戏，agent 思考时游戏照常进行，带排行榜。
   <br><a href="https://realtimeagents.org/skydive-index/?project=waple0820%2Fskydive-game-bench"><img src="https://realtimeagents.org/skydive-index/waple0820--skydive-game-bench.webp" width="320" alt="skydive-game-bench demo"></a>
 - [lexmount/livestage](https://github.com/lexmount/livestage) - 测试 agent 能否完成电脑任务，并在被语音打断时正确反应。
