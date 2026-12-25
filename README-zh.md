@@ -356,7 +356,7 @@ Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架
 
 在"时机决定成败"的任务上给 agent 打分的基准。
 
-- [Realtime-Bench](https://realtimeagents.org/) - 对已部署 agent 做端到端评测的基准，任务都有时效、需要交互。1.5 版共 15 个任务，工作、生活、娱乐各 5 个，覆盖 13 个领域，例如空中交通管制、IT 运维、家庭安防、方块下落类游戏。agent 操作时应用一直在变，只有在用户要的结果仍然来得及时做到才算成功，所以 harness 的设计和推理延迟都会计入成绩。（[排行榜](https://realtimeagents.org/leaderboard/)、[论文](https://arxiv.org/abs/2610.22155)、[代码](https://github.com/RealtimeAgents/Realtime-Bench)）
+- [Realtime-Bench](https://realtimeagents.org/) - 首个面向长程交互式电脑操作任务的基准。1.5 版包含 15 个高难度的屏幕任务，取自生活、工作和游戏中的真实场景，同时考验 System 1 和 System 2 能力。Skydive 只能稳定解决其中的 33.3%。（[排行榜](https://realtimeagents.org/leaderboard/)、[论文](https://arxiv.org/abs/2610.22155)、[代码](https://github.com/RealtimeAgents/Realtime-Bench)）
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) - 五十个浏览器游戏，agent 思考时游戏照常进行，带排行榜。
 - [lexmount/livestage](https://github.com/lexmount/livestage) - 测试 agent 能否完成电脑任务，并在被语音打断时正确反应。
 - [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) - 由操作屏幕的 agent 完成的实验室机器人和仪器任务，附录像和检查。
