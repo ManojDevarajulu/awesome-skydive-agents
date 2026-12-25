@@ -76,7 +76,7 @@
 
 ### 🖥️ <a name="cross-platform-agents"></a>Cross-Platform Agents
 
-Desktop agents for two or more of macOS, Windows and Linux. Like every agent in this group, they see the screen and act on it without a Skydive account, most of them on spoken requests. Ordered by GitHub stars on 2026-12-25. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
+Desktop agents for two or more of macOS, Windows and Linux. They see the screen and act on it, most of them on spoken requests. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
 
 | Project | Language | Platforms | Models | Live |
 | --- | --- | --- | --- | --- |
@@ -146,12 +146,12 @@ Desktop agents for two or more of macOS, Windows and Linux. Like every agent in 
 
 ### 🍎 <a name="mac-agents"></a>Mac Agents
 
-Desktop agents for macOS only. Ordered by GitHub stars on 2026-12-25. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
+Desktop agents for macOS only. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
 
 | Project | Language | Platforms | Models | Live |
 | --- | --- | --- | --- | --- |
 | [loperdev/wingsuit](https://github.com/loperdev/wingsuit)<br><a href="https://realtimeagents.org/skydive-index/?project=loperdev%2Fwingsuit"><img src="https://realtimeagents.org/skydive-index/loperdev--wingsuit.webp" width="240" alt="wingsuit demo"></a> | Swift | 🍎 | Claude, OpenAI, OpenRouter, Ollama, LM Studio | ![stars](https://img.shields.io/github/stars/loperdev/wingsuit?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/loperdev/wingsuit?style=flat-square&label=updated) |
-| [cybopal/PauliBot](https://github.com/cybopal/PauliBot)<br><a href="https://realtimeagents.org/skydive-index/?project=cybopal%2FPauliBot">▶&nbsp;Demo</a> | Swift | 🍎 | Not stated | ![stars](https://img.shields.io/github/stars/cybopal/PauliBot?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/cybopal/PauliBot?style=flat-square&label=updated) |
+| [cybopal/PauliBot](https://github.com/cybopal/PauliBot)<br><a href="https://realtimeagents.org/skydive-index/?project=cybopal%2FPauliBot">▶&nbsp;Demo</a> | Swift | 🍎 |  | ![stars](https://img.shields.io/github/stars/cybopal/PauliBot?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/cybopal/PauliBot?style=flat-square&label=updated) |
 | [voice-cursor/open-voice-cursor](https://github.com/voice-cursor/open-voice-cursor)<br><a href="https://realtimeagents.org/skydive-index/?project=voice-cursor%2Fopen-voice-cursor"><img src="https://realtimeagents.org/skydive-index/voice-cursor--open-voice-cursor.webp" width="240" alt="open-voice-cursor demo"></a> | Swift | 🍎 | OpenAI (GPT-6.x), Claude, experimental local models | ![stars](https://img.shields.io/github/stars/voice-cursor/open-voice-cursor?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/voice-cursor/open-voice-cursor?style=flat-square&label=updated) |
 | [Souravdey777/notchling](https://github.com/Souravdey777/notchling)<br><a href="https://realtimeagents.org/skydive-index/?project=Souravdey777%2Fnotchling">▶&nbsp;Demo</a> | TypeScript | 🍎 | Claude, Gemini, Ollama, LM Studio | ![stars](https://img.shields.io/github/stars/Souravdey777/notchling?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Souravdey777/notchling?style=flat-square&label=updated) |
 | [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | Python | 🍎 | Any OpenAI Responses API, plus Dexter 0.8B executor | ![stars](https://img.shields.io/github/stars/Steelman-Labs/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Steelman-Labs/open-skydive?style=flat-square&label=updated) |
@@ -203,7 +203,7 @@ Desktop agents for macOS only. Ordered by GitHub stars on 2026-12-25. Platforms:
 
 ### 🪟 <a name="windows-agents"></a>Windows Agents
 
-Desktop agents for Windows only, some of which also reach a phone. Ordered by GitHub stars on 2026-12-25. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
+Desktop agents for Windows only, some of which also reach a phone. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
 
 | Project | Language | Platforms | Models | Live |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ Desktop agents for Windows only, some of which also reach a phone. Ordered by Gi
 | [Kryzern/Nyx](https://github.com/Kryzern/Nyx)<br><a href="https://realtimeagents.org/skydive-index/?project=Kryzern%2FNyx">▶&nbsp;Demo</a> | Python | 🪟 | Gemini Live, Claude Haiku, DeepSeek, OpenAI-compatible | ![stars](https://img.shields.io/github/stars/Kryzern/Nyx?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Kryzern/Nyx?style=flat-square&label=updated) |
 | [PHANTOMTONYT/line](https://github.com/PHANTOMTONYT/line)<br><a href="https://realtimeagents.org/skydive-index/?project=PHANTOMTONYT%2Fline"><img src="https://realtimeagents.org/skydive-index/phantomtonyt--line.webp" width="240" alt="line demo"></a> | Python | 🪟 📱 | OpenAI, Sarvam (speech), any OpenAI-compatible server | ![stars](https://img.shields.io/github/stars/PHANTOMTONYT/line?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/PHANTOMTONYT/line?style=flat-square&label=updated) |
 | [ferdousmikdad/Mikuda](https://github.com/ferdousmikdad/Mikuda)<br><a href="https://realtimeagents.org/skydive-index/?project=ferdousmikdad%2FMikuda"><img src="https://realtimeagents.org/skydive-index/ferdousmikdad--mikuda.webp" width="240" alt="Mikuda demo"></a> | Rust | 🪟 | Claude, Codex (ChatGPT plan), Gemini, local | ![stars](https://img.shields.io/github/stars/ferdousmikdad/Mikuda?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/ferdousmikdad/Mikuda?style=flat-square&label=updated) |
-| [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive) | Python | 🪟 | Not stated | ![stars](https://img.shields.io/github/stars/Ray-zuo/DeepDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Ray-zuo/DeepDive?style=flat-square&label=updated) |
+| [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive) | Python | 🪟 |  | ![stars](https://img.shields.io/github/stars/Ray-zuo/DeepDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Ray-zuo/DeepDive?style=flat-square&label=updated) |
 | [huangciallo67-dotcom/freefall-windows](https://github.com/huangciallo67-dotcom/freefall-windows)<br><a href="https://realtimeagents.org/skydive-index/?project=huangciallo67-dotcom%2Ffreefall-windows"><img src="https://realtimeagents.org/skydive-index/huangciallo67-dotcom--freefall-windows.webp" width="240" alt="freefall-windows demo"></a> | Python | 🪟 | Codex, DeepSeek, OpenAI, Anthropic, Gemini, Ollama | ![stars](https://img.shields.io/github/stars/huangciallo67-dotcom/freefall-windows?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/huangciallo67-dotcom/freefall-windows?style=flat-square&label=updated) |
 | [Sh1fuIs/urPal](https://github.com/Sh1fuIs/urPal)<br><a href="https://realtimeagents.org/skydive-index/?project=Sh1fuIs%2FurPal"><img src="https://realtimeagents.org/skydive-index/sh1fuis--urpal.webp" width="240" alt="urPal demo"></a> | Python | 🪟 | Gemini Live | ![stars](https://img.shields.io/github/stars/Sh1fuIs/urPal?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Sh1fuIs/urPal?style=flat-square&label=updated) |
 | [voyager67/freefall-windows](https://github.com/voyager67/freefall-windows)<br><a href="https://realtimeagents.org/skydive-index/?project=voyager67%2Ffreefall-windows"><img src="https://realtimeagents.org/skydive-index/voyager67--freefall-windows.webp" width="240" alt="freefall-windows demo"></a> | Python | 🪟 | Gemini, OpenAI, Claude, DeepSeek, OpenRouter, Ollama | ![stars](https://img.shields.io/github/stars/voyager67/freefall-windows?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/voyager67/freefall-windows?style=flat-square&label=updated) |
@@ -239,7 +239,7 @@ Desktop agents for Windows only, some of which also reach a phone. Ordered by Gi
 
 ### 🐧 <a name="linux-agents"></a>Linux Agents
 
-Desktop agents built for Linux first. Ordered by GitHub stars on 2026-12-25. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
+Desktop agents built for Linux first. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
 
 | Project | Language | Platforms | Models | Live |
 | --- | --- | --- | --- | --- |
@@ -250,7 +250,7 @@ Desktop agents built for Linux first. Ordered by GitHub stars on 2026-12-25. Pla
 
 ### 📱 <a name="phone-and-browser-agents"></a>Phone and Browser Agents
 
-Agents that work an Android phone, an iPhone or a web browser instead of the whole desktop. Ordered by GitHub stars on 2026-12-25. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
+Agents that work an Android phone, an iPhone or a web browser instead of the whole desktop. Platforms: 🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS.
 
 | Project | Language | Platforms | Models | Live |
 | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@ Agents that work an Android phone, an iPhone or a web browser instead of the who
 
 ### 🪂 <a name="skydive-clients-and-integrations"></a>Skydive Clients and Integrations
 
-Clients and tools that connect to the official Skydive service. They need a ChatGPT account with Skydive access and are not alternatives. 📱 marks Android, 📲 iOS.
+Clients and tools that connect to the official Skydive service. They need a ChatGPT account with Skydive access. 📱 marks Android, 📲 iOS.
 
 | Project | Language | What it does | Platforms | Live |
 | --- | --- | --- | --- | --- |
@@ -309,7 +309,7 @@ Notes and tools that document how Skydive works inside: its protocol, command la
 
 ### 🔌 <a name="plugins-and-mcp-servers"></a>Plugins and MCP Servers
 
-Add-ons that let a coding agent see the screen and operate the computer, rather than apps of their own.
+Add-ons that let a coding agent see the screen and operate the computer.
 
 | Project | Language | What it does | Platforms | Live |
 | --- | --- | --- | --- | --- |
@@ -338,7 +338,7 @@ Open weights trained to watch, listen and act at the same time, or the code to t
 
 ### 🗣️ <a name="realtime-model-apis"></a>Realtime Model APIs
 
-Session APIs that take streaming audio and video and return speech and tool calls. Several agents above are built directly on them.
+Session APIs that take streaming audio and video and return speech and tool calls.
 
 - [Gemini Live API](https://ai.google.dev/gemini-api/docs/live) - Bidirectional WebSocket sessions with Gemini for audio, video and tool calls.
 - [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime) - Low-latency speech-to-speech sessions over WebRTC or WebSocket.
@@ -346,7 +346,7 @@ Session APIs that take streaming audio and video and return speech and tool call
 
 ### 🧱 <a name="building-blocks"></a>Building Blocks
 
-Parts that Skydive agents are assembled from but that are not complete agents themselves: serving runtimes, computer-use drivers and screen parsers.
+Parts that Skydive agents are assembled from: serving runtimes, computer-use drivers and screen parsers.
 
 - [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni/tree/main/examples/sglive) - SGLive, an example in the SGLang-Omni serving runtime. It uses self-hosted Qwen3-ASR for transcription and a 27B model for routing, and the executor can be any vision model. Execution pauses as soon as the user speaks. It includes detailed measurements and a list of gaps on the serving side.
 - [trycua/cua](https://github.com/trycua/cua) - Computer-use drivers, cross-OS sandboxes and benchmarks. Several agents use its `cua-driver`.
