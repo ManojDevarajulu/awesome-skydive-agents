@@ -7,7 +7,7 @@ Contributions are welcome and encouraged! Whether you're fixing a typo, adding a
 This list is for Skydive agents: open-source agents that, like OpenAI's Skydive, watch a live screen or camera, listen while the user is talking, and act in the same loop. It also covers the realtime models, building blocks, benchmarks and research those agents depend on.
 
 - A project needs public code that runs, and either 5 GitHub stars or a demo of it working. Renamed copies of another project are not listed; forks with work of their own are.
-- Turn-based computer-use agents are listed only when realtime projects build on them or credit them.
+- Turn-based computer-use agents and demos without public code are not listed.
 
 ## How to Contribute
 

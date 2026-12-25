@@ -60,8 +60,6 @@
   - 🪟 - [Windows Agents](#windows-agents)
   - 🐧 - [Linux Agents](#linux-agents)
   - 📱 - [Phone and Browser Agents](#phone-and-browser-agents)
-  - 🔁 - [Turn-Based Computer-Use Agents](#turn-based-computer-use-agents)
-  - 🎬 - [Demos Without Code](#demos-without-code)
 - **Around the official Skydive**
   - 🪂 - [Skydive Clients and Integrations](#skydive-clients-and-integrations)
   - 🔬 - [Reverse Engineering](#reverse-engineering)
@@ -270,26 +268,6 @@ Agents that work an Android phone, an iPhone or a web browser instead of the who
 | [StarLight1212/open-skydive-mobile](https://github.com/StarLight1212/open-skydive-mobile) | JavaScript | 📱 | Codex CLI models | ![stars](https://img.shields.io/github/stars/StarLight1212/open-skydive-mobile?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/StarLight1212/open-skydive-mobile?style=flat-square&label=updated) |
 | [dimivelev/droiddive-android](https://github.com/dimivelev/droiddive-android) | Kotlin | 📱 | Gemini 4 Live | ![stars](https://img.shields.io/github/stars/dimivelev/droiddive-android?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/dimivelev/droiddive-android?style=flat-square&label=updated) |
 | [hl-yang96/PhoneDive](https://github.com/hl-yang96/PhoneDive) | Python | 🍎 📱 | Codex CLI, OpenAI, DeepSeek | ![stars](https://img.shields.io/github/stars/hl-yang96/PhoneDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/hl-yang96/PhoneDive?style=flat-square&label=updated) |
-
-### 🔁 <a name="turn-based-computer-use-agents"></a>Turn-Based Computer-Use Agents
-
-Earlier projects built around a screenshot, think, click loop without live voice. Several agents above credit them.
-
-| Project | Language | Live |
-| --- | --- | --- |
-| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | Rust | ![stars](https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/openinterpreter/openinterpreter?style=flat-square&label=updated) |
-| [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | Swift | ![stars](https://img.shields.io/github/stars/simular-ai/Agent-S?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/simular-ai/Agent-S?style=flat-square&label=updated) |
-| [OthersideAI/self-operating-computer](https://github.com/OthersideAI/self-operating-computer) | Python | ![stars](https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/OthersideAI/self-operating-computer?style=flat-square&label=updated) |
-| [farzaa/clicky](https://github.com/farzaa/clicky) | Swift | ![stars](https://img.shields.io/github/stars/farzaa/clicky?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/farzaa/clicky?style=flat-square&label=updated) |
-| [google-gemini/computer-use-preview](https://github.com/google-gemini/computer-use-preview) | Python | ![stars](https://img.shields.io/github/stars/google-gemini/computer-use-preview?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/google-gemini/computer-use-preview?style=flat-square&label=updated) |
-| [iFurySt/open-computer-use](https://github.com/iFurySt/open-computer-use) | Swift | ![stars](https://img.shields.io/github/stars/iFurySt/open-computer-use?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/iFurySt/open-computer-use?style=flat-square&label=updated) |
-| [e2b-dev/open-computer-use](https://github.com/e2b-dev/open-computer-use) | Python | ![stars](https://img.shields.io/github/stars/e2b-dev/open-computer-use?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/e2b-dev/open-computer-use?style=flat-square&label=updated) |
-
-### 🎬 <a name="demos-without-code"></a>Demos Without Code
-
-Systems shown only in a video or post, with no code or weights released.
-
-- [Skysurf](https://x.com/jianxliao/status/2133736734785433688) - Research prototype from Singular Intelligence in which one 4B model is natively full duplex: it watches, listens and acts at once on a single A100. The video shows a median of 86.6 ms from a dot appearing to the click. It is labelled as synthetic speech with replayed or simulated timing. No code, weights or paper have been released.
 
 ### 🪂 <a name="skydive-clients-and-integrations"></a>Skydive Clients and Integrations
 

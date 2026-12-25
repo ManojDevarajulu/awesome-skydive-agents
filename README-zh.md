@@ -60,8 +60,6 @@
   - 🪟 - [Windows agent](#windows-agents)
   - 🐧 - [Linux agent](#linux-agents)
   - 📱 - [手机与浏览器 agent](#phone-and-browser-agents)
-  - 🔁 - [回合制 computer-use agent](#turn-based-computer-use-agents)
-  - 🎬 - [只有演示、没有代码](#demos-without-code)
 - **围绕官方 Skydive**
   - 🪂 - [Skydive 客户端与集成](#skydive-clients-and-integrations)
   - 🔬 - [逆向分析](#reverse-engineering)
@@ -270,26 +268,6 @@
 | [StarLight1212/open-skydive-mobile](https://github.com/StarLight1212/open-skydive-mobile) | JavaScript | 📱 | Codex CLI 模型 | ![stars](https://img.shields.io/github/stars/StarLight1212/open-skydive-mobile?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/StarLight1212/open-skydive-mobile?style=flat-square&label=updated) |
 | [dimivelev/droiddive-android](https://github.com/dimivelev/droiddive-android) | Kotlin | 📱 | Gemini 4 Live | ![stars](https://img.shields.io/github/stars/dimivelev/droiddive-android?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/dimivelev/droiddive-android?style=flat-square&label=updated) |
 | [hl-yang96/PhoneDive](https://github.com/hl-yang96/PhoneDive) | Python | 🍎 📱 | Codex CLI, OpenAI, DeepSeek | ![stars](https://img.shields.io/github/stars/hl-yang96/PhoneDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/hl-yang96/PhoneDive?style=flat-square&label=updated) |
-
-### 🔁 <a name="turn-based-computer-use-agents"></a>回合制 computer-use agent
-
-Skydive 之前就有的"截图、思考、点击"循环，没有实时语音。上面不少项目在致谢里提到它们。
-
-| 项目 | 语言 | 最新 |
-| --- | --- | --- |
-| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | Rust | ![stars](https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/openinterpreter/openinterpreter?style=flat-square&label=updated) |
-| [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | Swift | ![stars](https://img.shields.io/github/stars/simular-ai/Agent-S?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/simular-ai/Agent-S?style=flat-square&label=updated) |
-| [OthersideAI/self-operating-computer](https://github.com/OthersideAI/self-operating-computer) | Python | ![stars](https://img.shields.io/github/stars/OthersideAI/self-operating-computer?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/OthersideAI/self-operating-computer?style=flat-square&label=updated) |
-| [farzaa/clicky](https://github.com/farzaa/clicky) | Swift | ![stars](https://img.shields.io/github/stars/farzaa/clicky?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/farzaa/clicky?style=flat-square&label=updated) |
-| [google-gemini/computer-use-preview](https://github.com/google-gemini/computer-use-preview) | Python | ![stars](https://img.shields.io/github/stars/google-gemini/computer-use-preview?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/google-gemini/computer-use-preview?style=flat-square&label=updated) |
-| [iFurySt/open-computer-use](https://github.com/iFurySt/open-computer-use) | Swift | ![stars](https://img.shields.io/github/stars/iFurySt/open-computer-use?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/iFurySt/open-computer-use?style=flat-square&label=updated) |
-| [e2b-dev/open-computer-use](https://github.com/e2b-dev/open-computer-use) | Python | ![stars](https://img.shields.io/github/stars/e2b-dev/open-computer-use?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/e2b-dev/open-computer-use?style=flat-square&label=updated) |
-
-### 🎬 <a name="demos-without-code"></a>只有演示、没有代码
-
-只在视频或帖子里展示过、没有公开代码或权重的系统。
-
-- [Skysurf](https://x.com/jianxliao/status/2133736734785433688) - Singular Intelligence 的研究原型：一个 4B 模型原生全双工，同时看、听、动手，跑在一张 A100 上。视频里新点出现到点击的中位时间 86.6 毫秒；视频标注为合成语音、重放或模拟计时。代码、权重、论文都没公开。
 
 ### 🪂 <a name="skydive-clients-and-integrations"></a>Skydive 客户端与集成
 
