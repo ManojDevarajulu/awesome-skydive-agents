@@ -76,7 +76,7 @@
 
 ### 🖥️ <a name="cross-platform-agents"></a>跨平台 agent
 
-支持 macOS、Windows、Linux 中至少两个的桌面 agent。这一组的 agent 都能看屏幕、动手操作，不需要 Skydive 账号，大多可以用语音指挥。 按 2026-12-25 的 GitHub 星数排序。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
+支持 macOS、Windows、Linux 中至少两个的桌面 agent。能看屏幕、动手操作，大多可以用语音指挥。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
 
 | 项目 | 语言 | 平台 | 模型 | 最新 |
 | --- | --- | --- | --- | --- |
@@ -146,12 +146,12 @@
 
 ### 🍎 <a name="mac-agents"></a>Mac agent
 
-只支持 macOS 的桌面 agent。 按 2026-12-25 的 GitHub 星数排序。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
+只支持 macOS 的桌面 agent。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
 
 | 项目 | 语言 | 平台 | 模型 | 最新 |
 | --- | --- | --- | --- | --- |
 | [loperdev/wingsuit](https://github.com/loperdev/wingsuit)<br><a href="https://realtimeagents.org/skydive-index/?project=loperdev%2Fwingsuit"><img src="https://realtimeagents.org/skydive-index/loperdev--wingsuit.webp" width="240" alt="wingsuit demo"></a> | Swift | 🍎 | Claude, OpenAI, OpenRouter, Ollama, LM Studio | ![stars](https://img.shields.io/github/stars/loperdev/wingsuit?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/loperdev/wingsuit?style=flat-square&label=updated) |
-| [cybopal/PauliBot](https://github.com/cybopal/PauliBot)<br><a href="https://realtimeagents.org/skydive-index/?project=cybopal%2FPauliBot">▶&nbsp;Demo</a> | Swift | 🍎 | 未说明 | ![stars](https://img.shields.io/github/stars/cybopal/PauliBot?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/cybopal/PauliBot?style=flat-square&label=updated) |
+| [cybopal/PauliBot](https://github.com/cybopal/PauliBot)<br><a href="https://realtimeagents.org/skydive-index/?project=cybopal%2FPauliBot">▶&nbsp;Demo</a> | Swift | 🍎 |  | ![stars](https://img.shields.io/github/stars/cybopal/PauliBot?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/cybopal/PauliBot?style=flat-square&label=updated) |
 | [voice-cursor/open-voice-cursor](https://github.com/voice-cursor/open-voice-cursor)<br><a href="https://realtimeagents.org/skydive-index/?project=voice-cursor%2Fopen-voice-cursor"><img src="https://realtimeagents.org/skydive-index/voice-cursor--open-voice-cursor.webp" width="240" alt="open-voice-cursor demo"></a> | Swift | 🍎 | OpenAI (GPT-6.x), Claude, 实验性本地模型 | ![stars](https://img.shields.io/github/stars/voice-cursor/open-voice-cursor?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/voice-cursor/open-voice-cursor?style=flat-square&label=updated) |
 | [Souravdey777/notchling](https://github.com/Souravdey777/notchling)<br><a href="https://realtimeagents.org/skydive-index/?project=Souravdey777%2Fnotchling">▶&nbsp;Demo</a> | TypeScript | 🍎 | Claude, Gemini, Ollama, LM Studio | ![stars](https://img.shields.io/github/stars/Souravdey777/notchling?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Souravdey777/notchling?style=flat-square&label=updated) |
 | [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | Python | 🍎 | 任意 OpenAI Responses 接口，加 0.8B 执行模型 Dexter | ![stars](https://img.shields.io/github/stars/Steelman-Labs/open-skydive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Steelman-Labs/open-skydive?style=flat-square&label=updated) |
@@ -203,7 +203,7 @@
 
 ### 🪟 <a name="windows-agents"></a>Windows agent
 
-只支持 Windows 的桌面 agent，其中几个也能操作手机。 按 2026-12-25 的 GitHub 星数排序。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
+只支持 Windows 的桌面 agent，其中几个也能操作手机。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
 
 | 项目 | 语言 | 平台 | 模型 | 最新 |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@
 | [Kryzern/Nyx](https://github.com/Kryzern/Nyx)<br><a href="https://realtimeagents.org/skydive-index/?project=Kryzern%2FNyx">▶&nbsp;Demo</a> | Python | 🪟 | Gemini Live, Claude Haiku, DeepSeek, OpenAI 兼容接口 | ![stars](https://img.shields.io/github/stars/Kryzern/Nyx?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Kryzern/Nyx?style=flat-square&label=updated) |
 | [PHANTOMTONYT/line](https://github.com/PHANTOMTONYT/line)<br><a href="https://realtimeagents.org/skydive-index/?project=PHANTOMTONYT%2Fline"><img src="https://realtimeagents.org/skydive-index/phantomtonyt--line.webp" width="240" alt="line demo"></a> | Python | 🪟 📱 | OpenAI, Sarvam （语音）, 任意 OpenAI 兼容服务 | ![stars](https://img.shields.io/github/stars/PHANTOMTONYT/line?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/PHANTOMTONYT/line?style=flat-square&label=updated) |
 | [ferdousmikdad/Mikuda](https://github.com/ferdousmikdad/Mikuda)<br><a href="https://realtimeagents.org/skydive-index/?project=ferdousmikdad%2FMikuda"><img src="https://realtimeagents.org/skydive-index/ferdousmikdad--mikuda.webp" width="240" alt="Mikuda demo"></a> | Rust | 🪟 | Claude、Codex（ChatGPT 订阅）、Gemini、本地 | ![stars](https://img.shields.io/github/stars/ferdousmikdad/Mikuda?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/ferdousmikdad/Mikuda?style=flat-square&label=updated) |
-| [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive) | Python | 🪟 | 未说明 | ![stars](https://img.shields.io/github/stars/Ray-zuo/DeepDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Ray-zuo/DeepDive?style=flat-square&label=updated) |
+| [Ray-zuo/DeepDive](https://github.com/Ray-zuo/DeepDive) | Python | 🪟 |  | ![stars](https://img.shields.io/github/stars/Ray-zuo/DeepDive?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Ray-zuo/DeepDive?style=flat-square&label=updated) |
 | [huangciallo67-dotcom/freefall-windows](https://github.com/huangciallo67-dotcom/freefall-windows)<br><a href="https://realtimeagents.org/skydive-index/?project=huangciallo67-dotcom%2Ffreefall-windows"><img src="https://realtimeagents.org/skydive-index/huangciallo67-dotcom--freefall-windows.webp" width="240" alt="freefall-windows demo"></a> | Python | 🪟 | Codex, DeepSeek, OpenAI, Anthropic, Gemini, Ollama | ![stars](https://img.shields.io/github/stars/huangciallo67-dotcom/freefall-windows?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/huangciallo67-dotcom/freefall-windows?style=flat-square&label=updated) |
 | [Sh1fuIs/urPal](https://github.com/Sh1fuIs/urPal)<br><a href="https://realtimeagents.org/skydive-index/?project=Sh1fuIs%2FurPal"><img src="https://realtimeagents.org/skydive-index/sh1fuis--urpal.webp" width="240" alt="urPal demo"></a> | Python | 🪟 | Gemini Live | ![stars](https://img.shields.io/github/stars/Sh1fuIs/urPal?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/Sh1fuIs/urPal?style=flat-square&label=updated) |
 | [voyager67/freefall-windows](https://github.com/voyager67/freefall-windows)<br><a href="https://realtimeagents.org/skydive-index/?project=voyager67%2Ffreefall-windows"><img src="https://realtimeagents.org/skydive-index/voyager67--freefall-windows.webp" width="240" alt="freefall-windows demo"></a> | Python | 🪟 | Gemini, OpenAI, Claude, DeepSeek, OpenRouter, Ollama | ![stars](https://img.shields.io/github/stars/voyager67/freefall-windows?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/voyager67/freefall-windows?style=flat-square&label=updated) |
@@ -239,7 +239,7 @@
 
 ### 🐧 <a name="linux-agents"></a>Linux agent
 
-专为 Linux 做的桌面 agent。 按 2026-12-25 的 GitHub 星数排序。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
+专为 Linux 做的桌面 agent。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
 
 | 项目 | 语言 | 平台 | 模型 | 最新 |
 | --- | --- | --- | --- | --- |
@@ -250,7 +250,7 @@
 
 ### 📱 <a name="phone-and-browser-agents"></a>手机与浏览器 agent
 
-操作安卓手机、iPhone 或浏览器，而不是整个桌面的 agent。 按 2026-12-25 的 GitHub 星数排序。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
+操作安卓手机、iPhone 或浏览器，而不是整个桌面的 agent。平台：🍎 macOS、🪟 Windows、🐧 Linux、📱 Android、📲 iOS。
 
 | 项目 | 语言 | 平台 | 模型 | 最新 |
 | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@
 
 ### 🪂 <a name="skydive-clients-and-integrations"></a>Skydive 客户端与集成
 
-接 OpenAI 官方 Skydive 服务的客户端和工具，仍需要有 Skydive 权限的 ChatGPT 账号，不是替代品。📱 表示安卓，📲 表示 iOS。
+接 OpenAI 官方 Skydive 服务的客户端和工具，仍需要有 Skydive 权限的 ChatGPT 账号。📱 表示安卓，📲 表示 iOS。
 
 | 项目 | 语言 | 做什么 | 平台 | 最新 |
 | --- | --- | --- | --- | --- |
@@ -309,7 +309,7 @@
 
 ### 🔌 <a name="plugins-and-mcp-servers"></a>插件与 MCP 服务
 
-给编码 agent 加上看屏幕、操作电脑的能力，本身不是独立应用。
+给编码 agent 加上看屏幕、操作电脑的能力。
 
 | 项目 | 语言 | 做什么 | 平台 | 最新 |
 | --- | --- | --- | --- | --- |
@@ -338,7 +338,7 @@
 
 ### 🗣️ <a name="realtime-model-apis"></a>实时模型接口
 
-接收流式音频和视频、返回语音和工具调用的会话接口，上面不少 agent 直接建在它们之上。
+接收流式音频和视频、返回语音和工具调用的会话接口。
 
 - [Gemini Live API](https://ai.google.dev/gemini-api/docs/live) - 与 Gemini 的双向 WebSocket 会话，支持音频、视频和工具调用。
 - [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime) - 经 WebRTC 或 WebSocket 的低延迟语音对语音会话。
@@ -346,7 +346,7 @@
 
 ### 🧱 <a name="building-blocks"></a>基础组件
 
-Skydive agent 的组成部件，本身不是完整的 agent：推理服务框架、computer-use 驱动、屏幕解析器。
+Skydive agent 的组成部件：推理服务框架、computer-use 驱动、屏幕解析器。
 
 - [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni/tree/main/examples/sglive) - SGLive，SGLang-Omni 推理框架里的示例：自建的 Qwen3-ASR 转写、27B 模型分流，执行可换任意视觉模型；用户一开口就暂停执行；带详细实测和推理服务侧的缺口清单。
 - [trycua/cua](https://github.com/trycua/cua) - computer-use 驱动、跨系统沙箱和基准，好几个 agent 用它的 `cua-driver`。

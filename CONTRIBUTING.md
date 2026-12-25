@@ -54,7 +54,7 @@ This list is for Skydive agents: open-source agents that, like OpenAI's Skydive,
 ## Guidelines
 
 * **Keep it consistent:** Follow the existing format and style of `README.md`. This includes formatting, capitalization, and punctuation.
-* **Star order:** Within each section, keep projects in order of GitHub stars, and add the date you checked if you refresh the counts.
+* **Star order:** Within each section, keep projects in order of GitHub stars.
 * **Accurate information:** Ensure that all information is accurate and up-to-date. Double-check links and descriptions before submitting your changes.
 * **One project per line:** List each project on a separate line for better readability.
 * **Clear descriptions:** Write concise and objective descriptions. Report measurements as the project reports them, and leave out "best", "fastest" and "first" unless a measurement backs the claim.
