@@ -28,6 +28,7 @@ This list is for Skydive agents: open-source agents that, like OpenAI's Skydive,
    | [owner/repo](https://github.com/owner/repo) | Python | 🍎 🪟 | Gemini Live, Ollama | ![stars](https://img.shields.io/github/stars/owner/repo?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/owner/repo?style=flat-square&label=updated) |
    ```
 
+    * If the project has a demo, a link to it under the name: add `<br><a href="https://link-to-the-demo">▶&nbsp;Demo</a>` after the project's link, or on a line of its own below a list entry. We replace it with a picture when the project is added to [SkydiveIndex](https://realtimeagents.org/skydive-index/).
     * In the other sections, a list entry with a brief description:
 
    ```markdown
