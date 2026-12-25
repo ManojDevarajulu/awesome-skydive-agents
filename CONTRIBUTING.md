@@ -6,6 +6,7 @@ Contributions are welcome and encouraged! Whether you're fixing a typo, adding a
 
 This list is for Skydive agents: open-source agents that, like OpenAI's Skydive, watch a live screen or camera, listen while the user is talking, and act in the same loop. It also covers the realtime models, building blocks, benchmarks and research those agents depend on.
 
+- A project needs public code that runs, and either 5 GitHub stars or a demo of it working. Renamed copies of another project are not listed; forks with work of their own are.
 - Turn-based computer-use agents are listed only when realtime projects build on them or credit them.
 
 ## How to Contribute
@@ -20,11 +21,11 @@ This list is for Skydive agents: open-source agents that, like OpenAI's Skydive,
 
 3. **Make your changes:** Edit `README.md` and `README-zh.md` with your additions or corrections. If you cannot write one of the languages, say so in the pull request and a maintainer will add it. Please follow the existing format and style. When adding a new project, make sure to include:
 
-    * The right section. If a new section is needed, add it to the list under Projects with its emoji and a one-line description under its heading.
-    * In Desktop Agents, Skydive Clients and Integrations, and Turn-Based Computer-Use Agents, a table row with the same columns as the rows around it, linked as `owner/repo`, with platforms written as icons (🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android):
+    * The right section. A desktop agent goes by the systems it runs on today: Cross-Platform for two or more of macOS, Windows and Linux, otherwise Mac, Windows or Linux. Something that needs the official Skydive service goes in Skydive Clients and Integrations, and an add-on for a coding agent in Plugins and MCP Servers. If a new section is needed, add it to the list under Projects with its emoji and a one-line description under its heading.
+    * In sections with a table, a row with the same columns as the rows around it, linked as `owner/repo`, with platforms written as icons (🍎 macOS, 🪟 Windows, 🐧 Linux, 📱 Android, 📲 iOS):
 
    ```markdown
-   | [owner/repo](https://github.com/owner/repo) | 120 | Python | 🍎 🪟 | Gemini Live, Ollama | ![stars](https://img.shields.io/github/stars/owner/repo?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/owner/repo?style=flat-square&label=updated) |
+   | [owner/repo](https://github.com/owner/repo) | Python | 🍎 🪟 | Gemini Live, Ollama | ![stars](https://img.shields.io/github/stars/owner/repo?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/owner/repo?style=flat-square&label=updated) |
    ```
 
     * In the other sections, a list entry with a brief description:
