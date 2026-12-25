@@ -51,44 +51,24 @@
 
 ## 🗂️ <a name="projects"></a>项目
 
-<p align="center">
-  <a href="#cross-platform-agents"><img src="docs/readme_assets/index/cross-platform-agents-zh.svg" width="19%" alt="跨平台 agent"></a>
-  <a href="#mac-agents"><img src="docs/readme_assets/index/mac-agents-zh.svg" width="19%" alt="Mac agent"></a>
-  <a href="#windows-agents"><img src="docs/readme_assets/index/windows-agents-zh.svg" width="19%" alt="Windows agent"></a>
-  <a href="#linux-agents"><img src="docs/readme_assets/index/linux-agents-zh.svg" width="19%" alt="Linux agent"></a>
-  <a href="#phone-and-browser-agents"><img src="docs/readme_assets/index/phone-and-browser-agents-zh.svg" width="19%" alt="手机与浏览器 agent"></a>
-  <a href="#skydive-clients-and-integrations"><img src="docs/readme_assets/index/skydive-clients-and-integrations-zh.svg" width="19%" alt="Skydive 客户端与集成"></a>
-  <a href="#reverse-engineering"><img src="docs/readme_assets/index/reverse-engineering-zh.svg" width="19%" alt="逆向分析"></a>
-  <a href="#plugins-and-mcp-servers"><img src="docs/readme_assets/index/plugins-and-mcp-servers-zh.svg" width="19%" alt="插件与 MCP 服务"></a>
-  <a href="#open-models"><img src="docs/readme_assets/index/open-models-zh.svg" width="19%" alt="开放模型"></a>
-  <a href="#realtime-model-apis"><img src="docs/readme_assets/index/realtime-model-apis-zh.svg" width="19%" alt="实时模型接口"></a>
-  <a href="#building-blocks"><img src="docs/readme_assets/index/building-blocks-zh.svg" width="19%" alt="基础组件"></a>
-  <a href="#benchmarks-and-evaluations"><img src="docs/readme_assets/index/benchmarks-and-evaluations-zh.svg" width="19%" alt="基准与评测"></a>
-  <a href="#embodied-and-robotics"><img src="docs/readme_assets/index/embodied-and-robotics-zh.svg" width="19%" alt="具身与机器人"></a>
-  <a href="#other-lists"><img src="docs/readme_assets/index/other-lists-zh.svg" width="19%" alt="其他列表"></a>
-  <a href="https://realtimeagents.org/skydive-index/"><img src="docs/readme_assets/index/skydive-index-zh.svg" width="19%" alt="SkydiveIndex"></a>
-</p>
-
-<!-- SkydiveIndex reads its groups from this list: keep it in step with the cards above.
 - **Agent**
-  - 🖥️ - [跨平台 agent](#cross-platform-agents)
-  - 🍎 - [Mac agent](#mac-agents)
-  - 🪟 - [Windows agent](#windows-agents)
-  - 🐧 - [Linux agent](#linux-agents)
-  - 📱 - [手机与浏览器 agent](#phone-and-browser-agents)
+  - 🖥️ [跨平台 agent](#cross-platform-agents)
+  - 🍎 [Mac agent](#mac-agents)
+  - 🪟 [Windows agent](#windows-agents)
+  - 🐧 [Linux agent](#linux-agents)
+  - 📱 [手机与浏览器 agent](#phone-and-browser-agents)
 - **围绕官方 Skydive**
-  - 🪂 - [Skydive 客户端与集成](#skydive-clients-and-integrations)
-  - 🔬 - [逆向分析](#reverse-engineering)
+  - 🪂 [Skydive 客户端与集成](#skydive-clients-and-integrations)
+  - 🔬 [逆向分析](#reverse-engineering)
 - **用来搭 agent**
-  - 🔌 - [插件与 MCP 服务](#plugins-and-mcp-servers)
-  - 🧠 - [开放模型](#open-models)
-  - 🗣️ - [实时模型接口](#realtime-model-apis)
-  - 🧱 - [基础组件](#building-blocks)
+  - 🔌 [插件与 MCP 服务](#plugins-and-mcp-servers)
+  - 🧠 [开放模型](#open-models)
+  - 🗣️ [实时模型接口](#realtime-model-apis)
+  - 🧱 [基础组件](#building-blocks)
 - **评测与研究**
-  - 📊 - [基准与评测](#benchmarks-and-evaluations)
-  - 🤖 - [具身与机器人](#embodied-and-robotics)
-  - 📚 - [其他列表](#other-lists)
--->
+  - 📊 [基准与评测](#benchmarks-and-evaluations)
+  - 🤖 [具身与机器人](#embodied-and-robotics)
+  - 📚 [其他列表](#other-lists)
 
 <a name="desktop-agents"></a>
 
