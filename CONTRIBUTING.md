@@ -7,7 +7,7 @@ Contributions are welcome and encouraged! Whether you're fixing a typo, adding a
 This list is for Skydive agents: open-source agents that, like OpenAI's Skydive, watch a live screen or camera, listen while the user is talking, and act in the same loop. It also covers the realtime models, building blocks, benchmarks and research those agents depend on.
 
 - A project needs public code that runs, and either 5 GitHub stars or a demo of it working. Renamed copies of another project are not listed; forks with work of their own are.
-- Turn-based computer-use agents are listed only when realtime projects build on them or credit them.
+- Turn-based computer-use agents and demos without public code are not listed.
 
 ## How to Contribute
 
@@ -28,6 +28,7 @@ This list is for Skydive agents: open-source agents that, like OpenAI's Skydive,
    | [owner/repo](https://github.com/owner/repo) | Python | 🍎 🪟 | Gemini Live, Ollama | ![stars](https://img.shields.io/github/stars/owner/repo?style=flat-square&label=%E2%98%85) ![last commit](https://img.shields.io/github/last-commit/owner/repo?style=flat-square&label=updated) |
    ```
 
+    * If the project has a demo, a link to it under the name: add `<br><a href="https://link-to-the-demo">▶&nbsp;Demo</a>` after the project's link, or on a line of its own below a list entry. We replace it with a picture when the project is added to [SkydiveIndex](https://realtimeagents.org/skydive-index/).
     * In the other sections, a list entry with a brief description:
 
    ```markdown
