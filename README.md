@@ -51,44 +51,24 @@ To filter by platform, local models or demo, use [SkydiveIndex](https://realtime
 
 ## 🗂️ <a name="projects"></a>Projects
 
-<p align="center">
-  <a href="#cross-platform-agents"><img src="docs/readme_assets/index/cross-platform-agents.svg" width="19%" alt="Cross-Platform Agents"></a>
-  <a href="#mac-agents"><img src="docs/readme_assets/index/mac-agents.svg" width="19%" alt="Mac Agents"></a>
-  <a href="#windows-agents"><img src="docs/readme_assets/index/windows-agents.svg" width="19%" alt="Windows Agents"></a>
-  <a href="#linux-agents"><img src="docs/readme_assets/index/linux-agents.svg" width="19%" alt="Linux Agents"></a>
-  <a href="#phone-and-browser-agents"><img src="docs/readme_assets/index/phone-and-browser-agents.svg" width="19%" alt="Phone and Browser Agents"></a>
-  <a href="#skydive-clients-and-integrations"><img src="docs/readme_assets/index/skydive-clients-and-integrations.svg" width="19%" alt="Skydive Clients and Integrations"></a>
-  <a href="#reverse-engineering"><img src="docs/readme_assets/index/reverse-engineering.svg" width="19%" alt="Reverse Engineering"></a>
-  <a href="#plugins-and-mcp-servers"><img src="docs/readme_assets/index/plugins-and-mcp-servers.svg" width="19%" alt="Plugins and MCP Servers"></a>
-  <a href="#open-models"><img src="docs/readme_assets/index/open-models.svg" width="19%" alt="Open Models"></a>
-  <a href="#realtime-model-apis"><img src="docs/readme_assets/index/realtime-model-apis.svg" width="19%" alt="Realtime Model APIs"></a>
-  <a href="#building-blocks"><img src="docs/readme_assets/index/building-blocks.svg" width="19%" alt="Building Blocks"></a>
-  <a href="#benchmarks-and-evaluations"><img src="docs/readme_assets/index/benchmarks-and-evaluations.svg" width="19%" alt="Benchmarks and Evaluations"></a>
-  <a href="#embodied-and-robotics"><img src="docs/readme_assets/index/embodied-and-robotics.svg" width="19%" alt="Embodied and Robotics"></a>
-  <a href="#other-lists"><img src="docs/readme_assets/index/other-lists.svg" width="19%" alt="Other Lists"></a>
-  <a href="https://realtimeagents.org/skydive-index/"><img src="docs/readme_assets/index/skydive-index.svg" width="19%" alt="SkydiveIndex"></a>
-</p>
-
-<!-- SkydiveIndex reads its groups from this list: keep it in step with the cards above.
 - **Agents**
-  - 🖥️ - [Cross-Platform Agents](#cross-platform-agents)
-  - 🍎 - [Mac Agents](#mac-agents)
-  - 🪟 - [Windows Agents](#windows-agents)
-  - 🐧 - [Linux Agents](#linux-agents)
-  - 📱 - [Phone and Browser Agents](#phone-and-browser-agents)
+  - 🖥️ [Cross-Platform Agents](#cross-platform-agents)
+  - 🍎 [Mac Agents](#mac-agents)
+  - 🪟 [Windows Agents](#windows-agents)
+  - 🐧 [Linux Agents](#linux-agents)
+  - 📱 [Phone and Browser Agents](#phone-and-browser-agents)
 - **Around the official Skydive**
-  - 🪂 - [Skydive Clients and Integrations](#skydive-clients-and-integrations)
-  - 🔬 - [Reverse Engineering](#reverse-engineering)
+  - 🪂 [Skydive Clients and Integrations](#skydive-clients-and-integrations)
+  - 🔬 [Reverse Engineering](#reverse-engineering)
 - **For building agents**
-  - 🔌 - [Plugins and MCP Servers](#plugins-and-mcp-servers)
-  - 🧠 - [Open Models](#open-models)
-  - 🗣️ - [Realtime Model APIs](#realtime-model-apis)
-  - 🧱 - [Building Blocks](#building-blocks)
+  - 🔌 [Plugins and MCP Servers](#plugins-and-mcp-servers)
+  - 🧠 [Open Models](#open-models)
+  - 🗣️ [Realtime Model APIs](#realtime-model-apis)
+  - 🧱 [Building Blocks](#building-blocks)
 - **Evaluation and research**
-  - 📊 - [Benchmarks and Evaluations](#benchmarks-and-evaluations)
-  - 🤖 - [Embodied and Robotics](#embodied-and-robotics)
-  - 📚 - [Other Lists](#other-lists)
--->
+  - 📊 [Benchmarks and Evaluations](#benchmarks-and-evaluations)
+  - 🤖 [Embodied and Robotics](#embodied-and-robotics)
+  - 📚 [Other Lists](#other-lists)
 
 <a name="desktop-agents"></a>
 
